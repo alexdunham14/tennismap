@@ -1,6 +1,6 @@
 {
 "season": 2026,
-"generated": "2026-10-01",
+"generated": "2026-11-01",
 "tournaments": [
 {
 "tour": "WTA",
@@ -9681,7 +9681,7 @@
 "end": "2026-05-24",
 "prize": "€612,620",
 "grade": null,
-"draw": "32 singles",
+"draw": "28 singles",
 "cancelled": false,
 "played": true,
 "page": "2026_ATP_Tour"
@@ -15348,7 +15348,7 @@
 "grade": null,
 "draw": "28 singles",
 "cancelled": false,
-"played": false,
+"played": true,
 "page": "2026_ATP_Tour"
 },
 {
@@ -19024,7 +19024,7 @@
 "surface": "Hard",
 "start": "2026-08-31",
 "end": "2026-09-13",
-"prize": null,
+"prize": "$54,000,000",
 "grade": null,
 "draw": "128 singles",
 "cancelled": false,
@@ -21395,7 +21395,7 @@
 "grade": null,
 "draw": "32 singles",
 "cancelled": false,
-"played": false,
+"played": true,
 "page": "2026_ATP_Tour"
 },
 {
@@ -21411,7 +21411,7 @@
 "grade": null,
 "draw": "32 singles",
 "cancelled": false,
-"played": false,
+"played": true,
 "page": "2026_ATP_Challenger_Tour"
 },
 {
@@ -21427,7 +21427,7 @@
 "grade": null,
 "draw": "32 singles",
 "cancelled": false,
-"played": false,
+"played": true,
 "page": "2026_ATP_Challenger_Tour"
 },
 {
@@ -21443,7 +21443,7 @@
 "grade": null,
 "draw": "32 singles",
 "cancelled": false,
-"played": false,
+"played": true,
 "page": "2026_ATP_Tour"
 },
 {
@@ -21459,7 +21459,7 @@
 "grade": null,
 "draw": "32 singles",
 "cancelled": false,
-"played": false,
+"played": true,
 "page": "2026_ATP_Challenger_Tour"
 },
 {
@@ -21475,7 +21475,7 @@
 "grade": null,
 "draw": "32 singles",
 "cancelled": false,
-"played": false,
+"played": true,
 "page": "2026_ATP_Challenger_Tour"
 },
 {
@@ -21491,7 +21491,7 @@
 "grade": "M15",
 "draw": null,
 "cancelled": false,
-"played": false,
+"played": true,
 "page": "2026_ITF_Men%27s_World_Tennis_Tour_(July%E2%80%93September)"
 },
 {
@@ -21507,7 +21507,7 @@
 "grade": "M15",
 "draw": null,
 "cancelled": false,
-"played": false,
+"played": true,
 "page": "2026_ITF_Men%27s_World_Tennis_Tour_(July%E2%80%93September)"
 },
 {
@@ -21523,7 +21523,7 @@
 "grade": "M15",
 "draw": null,
 "cancelled": false,
-"played": false,
+"played": true,
 "page": "2026_ITF_Men%27s_World_Tennis_Tour_(July%E2%80%93September)"
 },
 {
@@ -21539,25 +21539,8 @@
 "grade": "M15",
 "draw": null,
 "cancelled": false,
-"played": false,
+"played": true,
 "page": "2026_ITF_Men%27s_World_Tennis_Tour_(July%E2%80%93September)"
-},
-{
-"tour": "ATP",
-"name": "M15 Luan",
-"city": "Luan",
-"country": "China",
-"category": "ITF",
-"surface": "Hard",
-"start": "2026-09-28",
-"end": "2026-10-04",
-"prize": "$15,000",
-"grade": "M15",
-"draw": null,
-"cancelled": false,
-"played": false,
-"page": "itftennis.com",
-"link": "https://www.itftennis.com/en/tournament/m15-luan/chn/2026/m-itf-chn-2026-031/"
 },
 {
 "tour": "ATP",
@@ -21572,7 +21555,7 @@
 "grade": "M15",
 "draw": null,
 "cancelled": false,
-"played": false,
+"played": true,
 "page": "2026_ITF_Men%27s_World_Tennis_Tour_(July%E2%80%93September)"
 },
 {
@@ -21588,7 +21571,7 @@
 "grade": "M15",
 "draw": null,
 "cancelled": false,
-"played": false,
+"played": true,
 "page": "2026_ITF_Men%27s_World_Tennis_Tour_(July%E2%80%93September)"
 },
 {
@@ -21604,7 +21587,7 @@
 "grade": "M15",
 "draw": null,
 "cancelled": false,
-"played": false,
+"played": true,
 "page": "2026_ITF_Men%27s_World_Tennis_Tour_(July%E2%80%93September)"
 },
 {
@@ -21620,7 +21603,7 @@
 "grade": "M15",
 "draw": null,
 "cancelled": false,
-"played": false,
+"played": true,
 "page": "2026_ITF_Men%27s_World_Tennis_Tour_(July%E2%80%93September)"
 },
 {
@@ -21636,7 +21619,7 @@
 "grade": "M25",
 "draw": null,
 "cancelled": false,
-"played": false,
+"played": true,
 "page": "2026_ITF_Men%27s_World_Tennis_Tour_(July%E2%80%93September)"
 },
 {
@@ -21652,25 +21635,8 @@
 "grade": "M25",
 "draw": null,
 "cancelled": false,
-"played": false,
+"played": true,
 "page": "2026_ITF_Men%27s_World_Tennis_Tour_(July%E2%80%93September)"
-},
-{
-"tour": "ATP",
-"name": "M25 Santa Margherita di Pula",
-"city": "Santa Margherita di Pula",
-"country": "Italy",
-"category": "ITF",
-"surface": "Clay",
-"start": "2026-09-28",
-"end": "2026-10-03",
-"prize": "$30,000",
-"grade": "M25",
-"draw": null,
-"cancelled": true,
-"played": false,
-"page": "itftennis.com",
-"link": "https://www.itftennis.com/en/tournament/m25-santa-margherita-di-pula-(cancelled)/ita/2026/m-itf-ita-2026-041/"
 },
 {
 "tour": "ATP",
@@ -21685,7 +21651,7 @@
 "grade": "M25",
 "draw": null,
 "cancelled": false,
-"played": false,
+"played": true,
 "page": "2026_ITF_Men%27s_World_Tennis_Tour_(July%E2%80%93September)"
 },
 {
@@ -21701,7 +21667,7 @@
 "grade": "M25",
 "draw": null,
 "cancelled": false,
-"played": false,
+"played": true,
 "page": "2026_ITF_Men%27s_World_Tennis_Tour_(July%E2%80%93September)"
 },
 {
@@ -21717,7 +21683,7 @@
 "grade": null,
 "draw": "32 singles",
 "cancelled": false,
-"played": false,
+"played": true,
 "page": "2026_ATP_Challenger_Tour"
 },
 {
@@ -21733,7 +21699,7 @@
 "grade": null,
 "draw": "32 singles",
 "cancelled": false,
-"played": false,
+"played": true,
 "page": "2026_ATP_Challenger_Tour"
 },
 {
@@ -21749,7 +21715,7 @@
 "grade": null,
 "draw": "32 singles",
 "cancelled": false,
-"played": false,
+"played": true,
 "page": "2026_WTA_125_tournaments"
 },
 {
@@ -21765,7 +21731,7 @@
 "grade": "W100",
 "draw": null,
 "cancelled": false,
-"played": false,
+"played": true,
 "page": "2026_ITF_Women%27s_World_Tennis_Tour_(July%E2%80%93September)"
 },
 {
@@ -21777,11 +21743,11 @@
 "surface": "Hard",
 "start": "2026-09-28",
 "end": "2026-10-09",
-"prize": null,
+"prize": "$9,415,725",
 "grade": null,
 "draw": "96 singles",
 "cancelled": false,
-"played": false,
+"played": true,
 "page": "2026_WTA_Tour"
 },
 {
@@ -21797,7 +21763,7 @@
 "grade": null,
 "draw": "32 singles",
 "cancelled": false,
-"played": false,
+"played": true,
 "page": "2026_WTA_125_tournaments"
 },
 {
@@ -21813,7 +21779,7 @@
 "grade": "W75",
 "draw": null,
 "cancelled": false,
-"played": false,
+"played": true,
 "page": "2026_ITF_Women%27s_World_Tennis_Tour_(July%E2%80%93September)"
 },
 {
@@ -21829,7 +21795,7 @@
 "grade": "W15",
 "draw": null,
 "cancelled": false,
-"played": false,
+"played": true,
 "page": "2026_ITF_Women%27s_World_Tennis_Tour_(July%E2%80%93September)"
 },
 {
@@ -21845,7 +21811,7 @@
 "grade": "W15",
 "draw": null,
 "cancelled": false,
-"played": false,
+"played": true,
 "page": "2026_ITF_Women%27s_World_Tennis_Tour_(July%E2%80%93September)"
 },
 {
@@ -21861,7 +21827,7 @@
 "grade": "W15",
 "draw": null,
 "cancelled": false,
-"played": false,
+"played": true,
 "page": "2026_ITF_Women%27s_World_Tennis_Tour_(July%E2%80%93September)"
 },
 {
@@ -21877,7 +21843,7 @@
 "grade": "W15",
 "draw": null,
 "cancelled": false,
-"played": false,
+"played": true,
 "page": "2026_ITF_Women%27s_World_Tennis_Tour_(July%E2%80%93September)"
 },
 {
@@ -21893,7 +21859,7 @@
 "grade": "W15",
 "draw": null,
 "cancelled": false,
-"played": false,
+"played": true,
 "page": "2026_ITF_Women%27s_World_Tennis_Tour_(July%E2%80%93September)"
 },
 {
@@ -21909,7 +21875,7 @@
 "grade": "W15",
 "draw": null,
 "cancelled": false,
-"played": false,
+"played": true,
 "page": "2026_ITF_Women%27s_World_Tennis_Tour_(July%E2%80%93September)"
 },
 {
@@ -21925,7 +21891,7 @@
 "grade": "W35",
 "draw": null,
 "cancelled": false,
-"played": false,
+"played": true,
 "page": "2026_ITF_Women%27s_World_Tennis_Tour_(July%E2%80%93September)"
 },
 {
@@ -21941,42 +21907,8 @@
 "grade": "W35",
 "draw": null,
 "cancelled": false,
-"played": false,
+"played": true,
 "page": "2026_ITF_Women%27s_World_Tennis_Tour_(July%E2%80%93September)"
-},
-{
-"tour": "WTA",
-"name": "W35 San Rafael",
-"city": "San Rafael",
-"country": "United States",
-"category": "ITF",
-"surface": "Hard",
-"start": "2026-09-28",
-"end": "2026-10-04",
-"prize": "$30,000",
-"grade": "W35",
-"draw": null,
-"cancelled": true,
-"played": false,
-"page": "itftennis.com",
-"link": "https://www.itftennis.com/en/tournament/w35-san-rafael-ca-(cancelled)/usa/2026/w-itf-usa-2026-045/"
-},
-{
-"tour": "WTA",
-"name": "W35 Santa Margherita di Pula",
-"city": "Santa Margherita di Pula",
-"country": "Italy",
-"category": "ITF",
-"surface": "Clay",
-"start": "2026-09-28",
-"end": "2026-10-04",
-"prize": "$30,000",
-"grade": "W35",
-"draw": null,
-"cancelled": true,
-"played": false,
-"page": "itftennis.com",
-"link": "https://www.itftennis.com/en/tournament/w35-santa-margherita-di-pula-(cancelled)/ita/2026/w-itf-ita-2026-034/"
 },
 {
 "tour": "WTA",
@@ -21991,7 +21923,7 @@
 "grade": "W35",
 "draw": null,
 "cancelled": false,
-"played": false,
+"played": true,
 "page": "2026_ITF_Women%27s_World_Tennis_Tour_(July%E2%80%93September)"
 },
 {
@@ -22007,7 +21939,7 @@
 "grade": null,
 "draw": "32 singles",
 "cancelled": false,
-"played": false,
+"played": true,
 "page": "2026_ATP_Challenger_Tour"
 },
 {
@@ -22023,7 +21955,23 @@
 "grade": null,
 "draw": "32 singles",
 "cancelled": false,
-"played": false,
+"played": true,
+"page": "2026_ATP_Challenger_Tour"
+},
+{
+"tour": "ATP",
+"name": "Ferrero Challenger",
+"city": "Villena",
+"country": "Spain",
+"category": "Challenger/125",
+"surface": "Hard",
+"start": "2026-10-05",
+"end": "2026-10-11",
+"prize": null,
+"grade": null,
+"draw": "32 singles",
+"cancelled": false,
+"played": true,
 "page": "2026_ATP_Challenger_Tour"
 },
 {
@@ -22039,7 +21987,7 @@
 "grade": null,
 "draw": "32 singles",
 "cancelled": false,
-"played": false,
+"played": true,
 "page": "2026_ATP_Challenger_Tour"
 },
 {
@@ -22055,7 +22003,7 @@
 "grade": "M15",
 "draw": null,
 "cancelled": false,
-"played": false,
+"played": true,
 "page": "2026_ITF_Men%27s_World_Tennis_Tour_(October%E2%80%93December)"
 },
 {
@@ -22071,7 +22019,7 @@
 "grade": "M15",
 "draw": null,
 "cancelled": false,
-"played": false,
+"played": true,
 "page": "2026_ITF_Men%27s_World_Tennis_Tour_(October%E2%80%93December)"
 },
 {
@@ -22087,7 +22035,7 @@
 "grade": "M15",
 "draw": null,
 "cancelled": false,
-"played": false,
+"played": true,
 "page": "2026_ITF_Men%27s_World_Tennis_Tour_(October%E2%80%93December)"
 },
 {
@@ -22103,7 +22051,7 @@
 "grade": "M15",
 "draw": null,
 "cancelled": false,
-"played": false,
+"played": true,
 "page": "2026_ITF_Men%27s_World_Tennis_Tour_(October%E2%80%93December)"
 },
 {
@@ -22119,7 +22067,7 @@
 "grade": "M15",
 "draw": null,
 "cancelled": false,
-"played": false,
+"played": true,
 "page": "2026_ITF_Men%27s_World_Tennis_Tour_(October%E2%80%93December)"
 },
 {
@@ -22135,7 +22083,7 @@
 "grade": "M15",
 "draw": null,
 "cancelled": false,
-"played": false,
+"played": true,
 "page": "2026_ITF_Men%27s_World_Tennis_Tour_(October%E2%80%93December)"
 },
 {
@@ -22151,7 +22099,7 @@
 "grade": "M15",
 "draw": null,
 "cancelled": false,
-"played": false,
+"played": true,
 "page": "2026_ITF_Men%27s_World_Tennis_Tour_(October%E2%80%93December)"
 },
 {
@@ -22167,7 +22115,7 @@
 "grade": "M25",
 "draw": null,
 "cancelled": false,
-"played": false,
+"played": true,
 "page": "2026_ITF_Men%27s_World_Tennis_Tour_(October%E2%80%93December)"
 },
 {
@@ -22183,7 +22131,7 @@
 "grade": "M25",
 "draw": null,
 "cancelled": false,
-"played": false,
+"played": true,
 "page": "2026_ITF_Men%27s_World_Tennis_Tour_(October%E2%80%93December)"
 },
 {
@@ -22199,25 +22147,8 @@
 "grade": "M25",
 "draw": null,
 "cancelled": false,
-"played": false,
+"played": true,
 "page": "2026_ITF_Men%27s_World_Tennis_Tour_(October%E2%80%93December)"
-},
-{
-"tour": "ATP",
-"name": "M25 Luan",
-"city": "Luan",
-"country": "China",
-"category": "ITF",
-"surface": "Hard",
-"start": "2026-10-05",
-"end": "2026-10-11",
-"prize": "$30,000",
-"grade": "M25",
-"draw": null,
-"cancelled": false,
-"played": false,
-"page": "itftennis.com",
-"link": "https://www.itftennis.com/en/tournament/m25-luan/chn/2026/m-itf-chn-2026-032/"
 },
 {
 "tour": "ATP",
@@ -22232,7 +22163,7 @@
 "grade": "M25",
 "draw": null,
 "cancelled": false,
-"played": false,
+"played": true,
 "page": "2026_ITF_Men%27s_World_Tennis_Tour_(October%E2%80%93December)"
 },
 {
@@ -22248,24 +22179,8 @@
 "grade": null,
 "draw": "96 singles",
 "cancelled": false,
-"played": false,
+"played": true,
 "page": "2026_ATP_Tour"
-},
-{
-"tour": "ATP",
-"name": "Villena Open",
-"city": "Villena",
-"country": "Spain",
-"category": "Challenger/125",
-"surface": "Hard",
-"start": "2026-10-05",
-"end": "2026-10-11",
-"prize": null,
-"grade": null,
-"draw": "32 singles",
-"cancelled": false,
-"played": false,
-"page": "2026_ATP_Challenger_Tour"
 },
 {
 "tour": "ATP",
@@ -22280,7 +22195,7 @@
 "grade": null,
 "draw": "32 singles",
 "cancelled": false,
-"played": false,
+"played": true,
 "page": "2026_ATP_Challenger_Tour"
 },
 {
@@ -22296,7 +22211,7 @@
 "grade": null,
 "draw": "32 singles",
 "cancelled": false,
-"played": false,
+"played": true,
 "page": "2026_WTA_125_tournaments"
 },
 {
@@ -22312,7 +22227,7 @@
 "grade": null,
 "draw": "32 singles",
 "cancelled": false,
-"played": false,
+"played": true,
 "page": "2026_WTA_125_tournaments"
 },
 {
@@ -22328,7 +22243,7 @@
 "grade": "W15",
 "draw": null,
 "cancelled": false,
-"played": false,
+"played": true,
 "page": "2026_ITF_Women%27s_World_Tennis_Tour_(October%E2%80%93December)"
 },
 {
@@ -22344,7 +22259,7 @@
 "grade": "W15",
 "draw": null,
 "cancelled": false,
-"played": false,
+"played": true,
 "page": "2026_ITF_Women%27s_World_Tennis_Tour_(October%E2%80%93December)"
 },
 {
@@ -22360,7 +22275,7 @@
 "grade": "W15",
 "draw": null,
 "cancelled": false,
-"played": false,
+"played": true,
 "page": "2026_ITF_Women%27s_World_Tennis_Tour_(October%E2%80%93December)"
 },
 {
@@ -22376,25 +22291,8 @@
 "grade": "W15",
 "draw": null,
 "cancelled": false,
-"played": false,
+"played": true,
 "page": "2026_ITF_Women%27s_World_Tennis_Tour_(October%E2%80%93December)"
-},
-{
-"tour": "WTA",
-"name": "W15 Maanshan",
-"city": "Maanshan",
-"country": "China",
-"category": "ITF",
-"surface": "Hard",
-"start": "2026-10-05",
-"end": "2026-10-11",
-"prize": "$15,000",
-"grade": "W15",
-"draw": null,
-"cancelled": false,
-"played": false,
-"page": "itftennis.com",
-"link": "https://www.itftennis.com/en/tournament/w15-maanshan/chn/2026/w-itf-chn-2026-035/"
 },
 {
 "tour": "WTA",
@@ -22409,7 +22307,7 @@
 "grade": "W15",
 "draw": null,
 "cancelled": false,
-"played": false,
+"played": true,
 "page": "2026_ITF_Women%27s_World_Tennis_Tour_(October%E2%80%93December)"
 },
 {
@@ -22425,7 +22323,7 @@
 "grade": "W15",
 "draw": null,
 "cancelled": false,
-"played": false,
+"played": true,
 "page": "2026_ITF_Women%27s_World_Tennis_Tour_(October%E2%80%93December)"
 },
 {
@@ -22441,7 +22339,7 @@
 "grade": "W35",
 "draw": null,
 "cancelled": false,
-"played": false,
+"played": true,
 "page": "2026_ITF_Women%27s_World_Tennis_Tour_(October%E2%80%93December)"
 },
 {
@@ -22457,7 +22355,7 @@
 "grade": "W35",
 "draw": null,
 "cancelled": false,
-"played": false,
+"played": true,
 "page": "2026_ITF_Women%27s_World_Tennis_Tour_(October%E2%80%93December)"
 },
 {
@@ -22473,7 +22371,7 @@
 "grade": "W35",
 "draw": null,
 "cancelled": false,
-"played": false,
+"played": true,
 "page": "2026_ITF_Women%27s_World_Tennis_Tour_(October%E2%80%93December)"
 },
 {
@@ -22489,7 +22387,7 @@
 "grade": "W35",
 "draw": null,
 "cancelled": false,
-"played": false,
+"played": true,
 "page": "2026_ITF_Women%27s_World_Tennis_Tour_(October%E2%80%93December)"
 },
 {
@@ -22505,7 +22403,7 @@
 "grade": "W35",
 "draw": null,
 "cancelled": false,
-"played": false,
+"played": true,
 "page": "2026_ITF_Women%27s_World_Tennis_Tour_(October%E2%80%93December)"
 },
 {
@@ -22521,7 +22419,7 @@
 "grade": "W35",
 "draw": null,
 "cancelled": false,
-"played": false,
+"played": true,
 "page": "2026_ITF_Women%27s_World_Tennis_Tour_(October%E2%80%93December)"
 },
 {
@@ -22537,7 +22435,7 @@
 "grade": "W35",
 "draw": null,
 "cancelled": false,
-"played": false,
+"played": true,
 "page": "2026_ITF_Women%27s_World_Tennis_Tour_(October%E2%80%93December)"
 },
 {
@@ -22553,7 +22451,7 @@
 "grade": "W50",
 "draw": null,
 "cancelled": false,
-"played": false,
+"played": true,
 "page": "2026_ITF_Women%27s_World_Tennis_Tour_(October%E2%80%93December)"
 },
 {
@@ -22569,7 +22467,7 @@
 "grade": "W50",
 "draw": null,
 "cancelled": false,
-"played": false,
+"played": true,
 "page": "2026_ITF_Women%27s_World_Tennis_Tour_(October%E2%80%93December)"
 },
 {
@@ -22585,41 +22483,8 @@
 "grade": "W50",
 "draw": null,
 "cancelled": false,
-"played": false,
+"played": true,
 "page": "2026_ITF_Women%27s_World_Tennis_Tour_(October%E2%80%93December)"
-},
-{
-"tour": "WTA",
-"name": "W50 Plovdiv",
-"city": "Plovdiv",
-"country": "Bulgaria",
-"category": "ITF",
-"surface": "Clay",
-"start": "2026-10-05",
-"end": "2026-10-11",
-"prize": "$40,000",
-"grade": "W50",
-"draw": null,
-"cancelled": true,
-"played": false,
-"page": "itftennis.com",
-"link": "https://www.itftennis.com/en/tournament/w50-plovdiv-cancelled/bul/2026/w-itf-bul-2026-005/"
-},
-{
-"tour": "ATP",
-"name": "Catania Challenger",
-"city": "Catania",
-"country": "Italy",
-"category": "Challenger/125",
-"surface": "Clay",
-"start": "2026-10-12",
-"end": "2026-10-18",
-"prize": null,
-"grade": null,
-"draw": "32 singles",
-"cancelled": false,
-"played": false,
-"page": "2026_ATP_Challenger_Tour"
 },
 {
 "tour": "ATP",
@@ -22634,7 +22499,7 @@
 "grade": null,
 "draw": "32 singles",
 "cancelled": false,
-"played": false,
+"played": true,
 "page": "2026_ATP_Challenger_Tour"
 },
 {
@@ -22646,13 +22511,12 @@
 "surface": "Clay",
 "start": "2026-10-12",
 "end": "2026-10-18",
-"prize": "$15,000",
+"prize": null,
 "grade": "M15",
 "draw": null,
 "cancelled": false,
-"played": false,
-"page": "itftennis.com",
-"link": "https://www.itftennis.com/en/tournament/m15-bol/cro/2026/m-itf-cro-2026-008/"
+"played": true,
+"page": "2026_ITF_Men%27s_World_Tennis_Tour_(October%E2%80%93December)"
 },
 {
 "tour": "ATP",
@@ -22663,13 +22527,12 @@
 "surface": "Hard",
 "start": "2026-10-12",
 "end": "2026-10-18",
-"prize": "$15,000",
+"prize": null,
 "grade": "M15",
 "draw": null,
 "cancelled": false,
-"played": false,
-"page": "itftennis.com",
-"link": "https://www.itftennis.com/en/tournament/m15-heraklion/gre/2026/m-itf-gre-2026-012/"
+"played": true,
+"page": "2026_ITF_Men%27s_World_Tennis_Tour_(October%E2%80%93December)"
 },
 {
 "tour": "ATP",
@@ -22680,13 +22543,28 @@
 "surface": "Hard",
 "start": "2026-10-12",
 "end": "2026-10-18",
-"prize": "$15,000",
+"prize": null,
 "grade": "M15",
 "draw": null,
 "cancelled": false,
-"played": false,
-"page": "itftennis.com",
-"link": "https://www.itftennis.com/en/tournament/m15-lexington-ky/usa/2026/m-itf-usa-2026-042/"
+"played": true,
+"page": "2026_ITF_Men%27s_World_Tennis_Tour_(October%E2%80%93December)"
+},
+{
+"tour": "ATP",
+"name": "M15 Maringá",
+"city": "Maringá",
+"country": "Brazil",
+"category": "ITF",
+"surface": "Clay",
+"start": "2026-10-12",
+"end": "2026-10-18",
+"prize": null,
+"grade": "M15",
+"draw": null,
+"cancelled": false,
+"played": true,
+"page": "2026_ITF_Men%27s_World_Tennis_Tour_(October%E2%80%93December)"
 },
 {
 "tour": "ATP",
@@ -22697,47 +22575,28 @@
 "surface": "Hard",
 "start": "2026-10-12",
 "end": "2026-10-18",
-"prize": "$15,000",
+"prize": null,
 "grade": "M15",
 "draw": null,
 "cancelled": false,
-"played": false,
-"page": "itftennis.com",
-"link": "https://www.itftennis.com/en/tournament/m15-monastir/tun/2026/m-itf-tun-2026-041/"
+"played": true,
+"page": "2026_ITF_Men%27s_World_Tennis_Tour_(October%E2%80%93December)"
 },
 {
 "tour": "ATP",
-"name": "M15 Offenbach",
-"city": "Offenbach",
+"name": "M15 Offenbach am Main",
+"city": "Offenbach am Main",
 "country": "Germany",
 "category": "ITF",
 "surface": "Hard",
 "start": "2026-10-12",
-"end": "2026-10-17",
-"prize": "$15,000",
-"grade": "M15",
-"draw": null,
-"cancelled": false,
-"played": false,
-"page": "itftennis.com",
-"link": "https://www.itftennis.com/en/tournament/m15-offenbach/ger/2026/m-itf-ger-2026-001/"
-},
-{
-"tour": "ATP",
-"name": "M15 Paranavaí",
-"city": "Paranavaí",
-"country": "Brazil",
-"category": "ITF",
-"surface": "Clay",
-"start": "2026-10-12",
 "end": "2026-10-18",
-"prize": "$15,000",
+"prize": null,
 "grade": "M15",
 "draw": null,
 "cancelled": false,
-"played": false,
-"page": "itftennis.com",
-"link": "https://www.itftennis.com/en/tournament/m15-maringa/bra/2026/m-itf-bra-2026-004/"
+"played": true,
+"page": "2026_ITF_Men%27s_World_Tennis_Tour_(October%E2%80%93December)"
 },
 {
 "tour": "ATP",
@@ -22748,13 +22607,12 @@
 "surface": "Clay",
 "start": "2026-10-12",
 "end": "2026-10-18",
-"prize": "$15,000",
+"prize": null,
 "grade": "M15",
 "draw": null,
 "cancelled": false,
-"played": false,
-"page": "itftennis.com",
-"link": "https://www.itftennis.com/en/tournament/m15-quito/ecu/2026/m-itf-ecu-2026-008/"
+"played": true,
+"page": "2026_ITF_Men%27s_World_Tennis_Tour_(October%E2%80%93December)"
 },
 {
 "tour": "ATP",
@@ -22765,13 +22623,12 @@
 "surface": "Hard",
 "start": "2026-10-12",
 "end": "2026-10-18",
-"prize": "$15,000",
+"prize": null,
 "grade": "M15",
 "draw": null,
 "cancelled": false,
-"played": false,
-"page": "itftennis.com",
-"link": "https://www.itftennis.com/en/tournament/m15-sharm-elsheikh/egy/2026/m-itf-egy-2026-017/"
+"played": true,
+"page": "2026_ITF_Men%27s_World_Tennis_Tour_(October%E2%80%93December)"
 },
 {
 "tour": "ATP",
@@ -22782,13 +22639,12 @@
 "surface": "Hard",
 "start": "2026-10-12",
 "end": "2026-10-18",
-"prize": "$15,000",
+"prize": null,
 "grade": "M15",
 "draw": null,
 "cancelled": false,
-"played": false,
-"page": "itftennis.com",
-"link": "https://www.itftennis.com/en/tournament/m15-szabolcsveresmart/hun/2026/m-itf-hun-2026-006/"
+"played": true,
+"page": "2026_ITF_Men%27s_World_Tennis_Tour_(October%E2%80%93December)"
 },
 {
 "tour": "ATP",
@@ -22799,13 +22655,12 @@
 "surface": "Hard",
 "start": "2026-10-12",
 "end": "2026-10-18",
-"prize": "$30,000",
+"prize": null,
 "grade": "M25",
 "draw": null,
 "cancelled": false,
-"played": false,
-"page": "itftennis.com",
-"link": "https://www.itftennis.com/en/tournament/m25-austin-tx/usa/2026/m-itf-usa-2026-045/"
+"played": true,
+"page": "2026_ITF_Men%27s_World_Tennis_Tour_(October%E2%80%93December)"
 },
 {
 "tour": "ATP",
@@ -22816,13 +22671,12 @@
 "surface": "Hard",
 "start": "2026-10-12",
 "end": "2026-10-18",
-"prize": "$30,000",
+"prize": null,
 "grade": "M25",
 "draw": null,
 "cancelled": false,
-"played": false,
-"page": "itftennis.com",
-"link": "https://www.itftennis.com/en/tournament/m25-luanda/ang/2026/m-itf-ang-2026-002/"
+"played": true,
+"page": "2026_ITF_Men%27s_World_Tennis_Tour_(October%E2%80%93December)"
 },
 {
 "tour": "ATP",
@@ -22833,13 +22687,12 @@
 "surface": "Hard",
 "start": "2026-10-12",
 "end": "2026-10-18",
-"prize": "$30,000",
+"prize": null,
 "grade": "M25",
 "draw": null,
 "cancelled": false,
-"played": false,
-"page": "itftennis.com",
-"link": "https://www.itftennis.com/en/tournament/m25-qian-daohu/chn/2026/m-itf-chn-2026-022/"
+"played": true,
+"page": "2026_ITF_Men%27s_World_Tennis_Tour_(October%E2%80%93December)"
 },
 {
 "tour": "ATP",
@@ -22849,14 +22702,13 @@
 "category": "ITF",
 "surface": "Clay",
 "start": "2026-10-12",
-"end": "2026-10-17",
-"prize": "$30,000",
+"end": "2026-10-18",
+"prize": null,
 "grade": "M25",
 "draw": null,
 "cancelled": false,
-"played": false,
-"page": "itftennis.com",
-"link": "https://www.itftennis.com/en/tournament/m25-santa-margherita-di-pula/ita/2026/m-itf-ita-2026-043/"
+"played": true,
+"page": "2026_ITF_Men%27s_World_Tennis_Tour_(October%E2%80%93December)"
 },
 {
 "tour": "ATP",
@@ -22867,13 +22719,12 @@
 "surface": "Hard",
 "start": "2026-10-12",
 "end": "2026-10-18",
-"prize": "$30,000",
+"prize": null,
 "grade": "M25",
 "draw": null,
 "cancelled": false,
-"played": false,
-"page": "itftennis.com",
-"link": "https://www.itftennis.com/en/tournament/m25-solapur/ind/2026/m-itf-ind-2026-010/"
+"played": true,
+"page": "2026_ITF_Men%27s_World_Tennis_Tour_(October%E2%80%93December)"
 },
 {
 "tour": "ATP",
@@ -22888,7 +22739,7 @@
 "grade": null,
 "draw": "32 singles",
 "cancelled": false,
-"played": false,
+"played": true,
 "page": "2026_ATP_Challenger_Tour"
 },
 {
@@ -22904,7 +22755,7 @@
 "grade": null,
 "draw": "32 singles",
 "cancelled": false,
-"played": false,
+"played": true,
 "page": "2026_ATP_Challenger_Tour"
 },
 {
@@ -22920,7 +22771,7 @@
 "grade": null,
 "draw": "32 singles",
 "cancelled": false,
-"played": false,
+"played": true,
 "page": "2026_ATP_Challenger_Tour"
 },
 {
@@ -22936,8 +22787,40 @@
 "grade": null,
 "draw": "32 singles",
 "cancelled": false,
-"played": false,
+"played": true,
 "page": "2026_ATP_Challenger_Tour"
+},
+{
+"tour": "ATP",
+"name": "Trofeo Città di San Gregorio",
+"city": "Catania",
+"country": "Italy",
+"category": "Challenger/125",
+"surface": "Clay",
+"start": "2026-10-12",
+"end": "2026-10-18",
+"prize": null,
+"grade": null,
+"draw": "32 singles",
+"cancelled": false,
+"played": true,
+"page": "2026_ATP_Challenger_Tour"
+},
+{
+"tour": "WTA",
+"name": "Edmond Open",
+"city": "Edmond",
+"country": "United States",
+"category": "ITF",
+"surface": "Hard",
+"start": "2026-10-12",
+"end": "2026-10-18",
+"prize": null,
+"grade": "W100",
+"draw": null,
+"cancelled": false,
+"played": true,
+"page": "2026_ITF_Women%27s_World_Tennis_Tour_(October%E2%80%93December)"
 },
 {
 "tour": "WTA",
@@ -22948,11 +22831,11 @@
 "surface": "Clay",
 "start": "2026-10-12",
 "end": "2026-10-18",
-"prize": "$115,000",
+"prize": "€100,000",
 "grade": null,
 "draw": "32 singles",
 "cancelled": false,
-"played": false,
+"played": true,
 "page": "2026_WTA_125_tournaments"
 },
 {
@@ -22968,7 +22851,7 @@
 "grade": null,
 "draw": "32 singles",
 "cancelled": false,
-"played": false,
+"played": true,
 "page": "2026_WTA_125_tournaments"
 },
 {
@@ -22980,29 +22863,12 @@
 "surface": "Clay",
 "start": "2026-10-12",
 "end": "2026-10-18",
-"prize": "$115,000",
+"prize": "€100,000",
 "grade": null,
 "draw": "32 singles",
 "cancelled": false,
-"played": false,
+"played": true,
 "page": "2026_WTA_125_tournaments"
-},
-{
-"tour": "WTA",
-"name": "W100 Edmond",
-"city": "Edmond",
-"country": "United States",
-"category": "ITF",
-"surface": "Hard",
-"start": "2026-10-12",
-"end": "2026-10-18",
-"prize": "$100,000",
-"grade": "W100",
-"draw": null,
-"cancelled": false,
-"played": false,
-"page": "itftennis.com",
-"link": "https://www.itftennis.com/en/tournament/w100-edmond-ok/usa/2026/w-itf-usa-2026-049/"
 },
 {
 "tour": "WTA",
@@ -23013,47 +22879,44 @@
 "surface": "Clay",
 "start": "2026-10-12",
 "end": "2026-10-18",
-"prize": "$15,000",
+"prize": null,
 "grade": "W15",
 "draw": null,
 "cancelled": false,
-"played": false,
-"page": "itftennis.com",
-"link": "https://www.itftennis.com/en/tournament/w15-bol/cro/2026/w-itf-cro-2026-004/"
+"played": true,
+"page": "2026_ITF_Women%27s_World_Tennis_Tour_(October%E2%80%93December)"
 },
 {
 "tour": "WTA",
-"name": "W15 Chisinau",
-"city": "Chisinau",
+"name": "W15 Chișinău",
+"city": "Chișinău",
 "country": "Moldova",
 "category": "ITF",
 "surface": "Clay",
 "start": "2026-10-12",
 "end": "2026-10-18",
-"prize": "$15,000",
+"prize": null,
 "grade": "W15",
 "draw": null,
 "cancelled": false,
-"played": false,
-"page": "itftennis.com",
-"link": "https://www.itftennis.com/en/tournament/w15-chisinau/mda/2026/w-itf-mda-2026-001/"
+"played": true,
+"page": "2026_ITF_Women%27s_World_Tennis_Tour_(October%E2%80%93December)"
 },
 {
 "tour": "WTA",
-"name": "W15 Lahore",
-"city": "Lahore",
+"name": "W15 Islamabad",
+"city": "Islamabad",
 "country": "Pakistan",
 "category": "ITF",
 "surface": "Hard",
 "start": "2026-10-12",
 "end": "2026-10-18",
-"prize": "$15,000",
+"prize": null,
 "grade": "W15",
 "draw": null,
 "cancelled": false,
-"played": false,
-"page": "itftennis.com",
-"link": "https://www.itftennis.com/en/tournament/w15-islamabad/pak/2026/w-itf-pak-2026-002/"
+"played": true,
+"page": "2026_ITF_Women%27s_World_Tennis_Tour_(October%E2%80%93December)"
 },
 {
 "tour": "WTA",
@@ -23064,13 +22927,12 @@
 "surface": "Clay",
 "start": "2026-10-12",
 "end": "2026-10-18",
-"prize": "$15,000",
+"prize": null,
 "grade": "W15",
 "draw": null,
 "cancelled": false,
-"played": false,
-"page": "itftennis.com",
-"link": "https://www.itftennis.com/en/tournament/w15-maceio/bra/2026/w-itf-bra-2026-008/"
+"played": true,
+"page": "2026_ITF_Women%27s_World_Tennis_Tour_(October%E2%80%93December)"
 },
 {
 "tour": "WTA",
@@ -23081,13 +22943,12 @@
 "surface": "Hard",
 "start": "2026-10-12",
 "end": "2026-10-18",
-"prize": "$15,000",
+"prize": null,
 "grade": "W15",
 "draw": null,
 "cancelled": false,
-"played": false,
-"page": "itftennis.com",
-"link": "https://www.itftennis.com/en/tournament/w15-sharm-elsheikh/egy/2026/w-itf-egy-2026-029/"
+"played": true,
+"page": "2026_ITF_Women%27s_World_Tennis_Tour_(October%E2%80%93December)"
 },
 {
 "tour": "WTA",
@@ -23098,13 +22959,12 @@
 "surface": "Hard",
 "start": "2026-10-12",
 "end": "2026-10-18",
-"prize": "$15,000",
+"prize": null,
 "grade": "W15",
 "draw": null,
 "cancelled": false,
-"played": false,
-"page": "itftennis.com",
-"link": "https://www.itftennis.com/en/tournament/w15-shenzhen/chn/2026/w-itf-chn-2026-037/"
+"played": true,
+"page": "2026_ITF_Women%27s_World_Tennis_Tour_(October%E2%80%93December)"
 },
 {
 "tour": "WTA",
@@ -23115,13 +22975,12 @@
 "surface": "Hard",
 "start": "2026-10-12",
 "end": "2026-10-18",
-"prize": "$30,000",
+"prize": null,
 "grade": "W35",
 "draw": null,
 "cancelled": false,
-"played": false,
-"page": "itftennis.com",
-"link": "https://www.itftennis.com/en/tournament/w35-birmingham/gbr/2026/w-itf-gbr-2026-011/"
+"played": true,
+"page": "2026_ITF_Women%27s_World_Tennis_Tour_(October%E2%80%93December)"
 },
 {
 "tour": "WTA",
@@ -23132,13 +22991,12 @@
 "surface": "Clay",
 "start": "2026-10-12",
 "end": "2026-10-18",
-"prize": "$30,000",
+"prize": null,
 "grade": "W35",
 "draw": null,
 "cancelled": false,
-"played": false,
-"page": "itftennis.com",
-"link": "https://www.itftennis.com/en/tournament/w35-heraklion/gre/2026/w-itf-gre-2026-011/"
+"played": true,
+"page": "2026_ITF_Women%27s_World_Tennis_Tour_(October%E2%80%93December)"
 },
 {
 "tour": "WTA",
@@ -23149,13 +23007,12 @@
 "surface": "Hard",
 "start": "2026-10-12",
 "end": "2026-10-18",
-"prize": "$30,000",
+"prize": null,
 "grade": "W35",
 "draw": null,
 "cancelled": false,
-"played": false,
-"page": "itftennis.com",
-"link": "https://www.itftennis.com/en/tournament/w35-monastir/tun/2026/w-itf-tun-2026-037/"
+"played": true,
+"page": "2026_ITF_Women%27s_World_Tennis_Tour_(October%E2%80%93December)"
 },
 {
 "tour": "WTA",
@@ -23166,13 +23023,12 @@
 "surface": "Hard",
 "start": "2026-10-12",
 "end": "2026-10-18",
-"prize": "$30,000",
+"prize": null,
 "grade": "W35",
 "draw": null,
 "cancelled": false,
-"played": false,
-"page": "itftennis.com",
-"link": "https://www.itftennis.com/en/tournament/w35-redding-ca/usa/2026/w-itf-usa-2026-050/"
+"played": true,
+"page": "2026_ITF_Women%27s_World_Tennis_Tour_(October%E2%80%93December)"
 },
 {
 "tour": "WTA",
@@ -23183,13 +23039,12 @@
 "surface": "Clay",
 "start": "2026-10-12",
 "end": "2026-10-18",
-"prize": "$30,000",
+"prize": null,
 "grade": "W35",
 "draw": null,
 "cancelled": false,
-"played": false,
-"page": "itftennis.com",
-"link": "https://www.itftennis.com/en/tournament/w35-santa-margherita-di-pula/ita/2026/w-itf-ita-2026-036/"
+"played": true,
+"page": "2026_ITF_Women%27s_World_Tennis_Tour_(October%E2%80%93December)"
 },
 {
 "tour": "WTA",
@@ -23200,13 +23055,12 @@
 "surface": "Hard",
 "start": "2026-10-12",
 "end": "2026-10-18",
-"prize": "$40,000",
+"prize": null,
 "grade": "W50",
 "draw": null,
 "cancelled": false,
-"played": false,
-"page": "itftennis.com",
-"link": "https://www.itftennis.com/en/tournament/w50-quebec-city/can/2026/w-itf-can-2026-003/"
+"played": true,
+"page": "2026_ITF_Women%27s_World_Tennis_Tour_(October%E2%80%93December)"
 },
 {
 "tour": "WTA",
@@ -23217,13 +23071,12 @@
 "surface": "Clay",
 "start": "2026-10-12",
 "end": "2026-10-18",
-"prize": "$40,000",
+"prize": null,
 "grade": "W50",
 "draw": null,
 "cancelled": false,
-"played": false,
-"page": "itftennis.com",
-"link": "https://www.itftennis.com/en/tournament/w50-stara-zagora/bul/2026/w-itf-bul-2026-004/"
+"played": true,
+"page": "2026_ITF_Women%27s_World_Tennis_Tour_(October%E2%80%93December)"
 },
 {
 "tour": "WTA",
@@ -23234,11 +23087,11 @@
 "surface": "Hard",
 "start": "2026-10-12",
 "end": "2026-10-18",
-"prize": null,
+"prize": "$4,088,211",
 "grade": null,
 "draw": "56 singles",
 "cancelled": false,
-"played": false,
+"played": true,
 "page": "2026_WTA_Tour"
 },
 {
@@ -23254,7 +23107,7 @@
 "grade": null,
 "draw": "28 singles",
 "cancelled": false,
-"played": false,
+"played": true,
 "page": "2026_ATP_Tour"
 },
 {
@@ -23270,7 +23123,7 @@
 "grade": null,
 "draw": "32 singles",
 "cancelled": false,
-"played": false,
+"played": true,
 "page": "2026_ATP_Challenger_Tour"
 },
 {
@@ -23286,7 +23139,7 @@
 "grade": null,
 "draw": "28 singles",
 "cancelled": false,
-"played": false,
+"played": true,
 "page": "2026_ATP_Tour"
 },
 {
@@ -23302,7 +23155,7 @@
 "grade": null,
 "draw": "32 singles",
 "cancelled": false,
-"played": false,
+"played": true,
 "page": "2026_ATP_Challenger_Tour"
 },
 {
@@ -23318,7 +23171,7 @@
 "grade": null,
 "draw": "32 singles",
 "cancelled": false,
-"played": false,
+"played": true,
 "page": "2026_ATP_Challenger_Tour"
 },
 {
@@ -23334,7 +23187,7 @@
 "grade": null,
 "draw": "28 singles",
 "cancelled": false,
-"played": false,
+"played": true,
 "page": "2026_ATP_Tour"
 },
 {
@@ -23350,7 +23203,7 @@
 "grade": null,
 "draw": "32 singles",
 "cancelled": false,
-"played": false,
+"played": true,
 "page": "2026_ATP_Challenger_Tour"
 },
 {
@@ -23366,7 +23219,7 @@
 "grade": null,
 "draw": "32 singles",
 "cancelled": false,
-"played": false,
+"played": true,
 "page": "2026_ATP_Challenger_Tour"
 },
 {
@@ -23378,13 +23231,12 @@
 "surface": "Clay",
 "start": "2026-10-19",
 "end": "2026-10-25",
-"prize": "$15,000",
+"prize": null,
 "grade": "M15",
 "draw": null,
 "cancelled": false,
-"played": false,
-"page": "itftennis.com",
-"link": "https://www.itftennis.com/en/tournament/m15-bol/cro/2026/m-itf-cro-2026-009/"
+"played": true,
+"page": "2026_ITF_Men%27s_World_Tennis_Tour_(October%E2%80%93December)"
 },
 {
 "tour": "ATP",
@@ -23395,13 +23247,12 @@
 "surface": "Hard",
 "start": "2026-10-19",
 "end": "2026-10-25",
-"prize": "$15,000",
+"prize": null,
 "grade": "M15",
 "draw": null,
 "cancelled": false,
-"played": false,
-"page": "itftennis.com",
-"link": "https://www.itftennis.com/en/tournament/m15-heraklion/gre/2026/m-itf-gre-2026-013/"
+"played": true,
+"page": "2026_ITF_Men%27s_World_Tennis_Tour_(October%E2%80%93December)"
 },
 {
 "tour": "ATP",
@@ -23412,30 +23263,28 @@
 "surface": "Hard",
 "start": "2026-10-19",
 "end": "2026-10-25",
-"prize": "$15,000",
+"prize": null,
 "grade": "M15",
 "draw": null,
 "cancelled": false,
-"played": false,
-"page": "itftennis.com",
-"link": "https://www.itftennis.com/en/tournament/m15-ithaca/usa/2026/m-itf-usa-2026-041/"
+"played": true,
+"page": "2026_ITF_Men%27s_World_Tennis_Tour_(October%E2%80%93December)"
 },
 {
 "tour": "ATP",
-"name": "M15 Maceio",
-"city": "Maceio",
+"name": "M15 Maceió",
+"city": "Maceió",
 "country": "Brazil",
 "category": "ITF",
 "surface": "Clay",
 "start": "2026-10-19",
 "end": "2026-10-25",
-"prize": "$15,000",
+"prize": null,
 "grade": "M15",
 "draw": null,
 "cancelled": false,
-"played": false,
-"page": "itftennis.com",
-"link": "https://www.itftennis.com/en/tournament/m15-maceio/bra/2026/m-itf-bra-2026-012/"
+"played": true,
+"page": "2026_ITF_Men%27s_World_Tennis_Tour_(October%E2%80%93December)"
 },
 {
 "tour": "ATP",
@@ -23446,13 +23295,12 @@
 "surface": "Hard",
 "start": "2026-10-19",
 "end": "2026-10-25",
-"prize": "$15,000",
+"prize": null,
 "grade": "M15",
 "draw": null,
 "cancelled": false,
-"played": false,
-"page": "itftennis.com",
-"link": "https://www.itftennis.com/en/tournament/m15-monastir/tun/2026/m-itf-tun-2026-042/"
+"played": true,
+"page": "2026_ITF_Men%27s_World_Tennis_Tour_(October%E2%80%93December)"
 },
 {
 "tour": "ATP",
@@ -23463,13 +23311,12 @@
 "surface": "Hard",
 "start": "2026-10-19",
 "end": "2026-10-25",
-"prize": "$15,000",
+"prize": null,
 "grade": "M15",
 "draw": null,
 "cancelled": false,
-"played": false,
-"page": "itftennis.com",
-"link": "https://www.itftennis.com/en/tournament/m15-sharm-elsheikh/egy/2026/m-itf-egy-2026-029/"
+"played": true,
+"page": "2026_ITF_Men%27s_World_Tennis_Tour_(October%E2%80%93December)"
 },
 {
 "tour": "ATP",
@@ -23480,30 +23327,12 @@
 "surface": "Hard",
 "start": "2026-10-19",
 "end": "2026-10-25",
-"prize": "$15,000",
+"prize": null,
 "grade": "M15",
 "draw": null,
 "cancelled": false,
-"played": false,
-"page": "itftennis.com",
-"link": "https://www.itftennis.com/en/tournament/m15-shenzhen/chn/2026/m-itf-chn-2026-033/"
-},
-{
-"tour": "ATP",
-"name": "M15 Singapore",
-"city": "Singapore",
-"country": "Singapore",
-"category": "ITF",
-"surface": "Hard",
-"start": "2026-10-19",
-"end": "2026-10-25",
-"prize": "$15,000",
-"grade": "M15",
-"draw": null,
-"cancelled": false,
-"played": false,
-"page": "itftennis.com",
-"link": "https://www.itftennis.com/en/tournament/m15-singapore/sgp/2026/m-itf-sgp-2026-004/"
+"played": true,
+"page": "2026_ITF_Men%27s_World_Tennis_Tour_(October%E2%80%93December)"
 },
 {
 "tour": "ATP",
@@ -23514,13 +23343,12 @@
 "surface": "Hard",
 "start": "2026-10-19",
 "end": "2026-10-25",
-"prize": "$15,000",
+"prize": null,
 "grade": "M15",
 "draw": null,
 "cancelled": false,
-"played": false,
-"page": "itftennis.com",
-"link": "https://www.itftennis.com/en/tournament/m15-tanagura/jpn/2026/m-itf-jpn-2026-001/"
+"played": true,
+"page": "2026_ITF_Men%27s_World_Tennis_Tour_(October%E2%80%93December)"
 },
 {
 "tour": "ATP",
@@ -23531,13 +23359,12 @@
 "surface": "Hard",
 "start": "2026-10-19",
 "end": "2026-10-25",
-"prize": "$30,000",
+"prize": null,
 "grade": "M25",
 "draw": null,
 "cancelled": false,
-"played": false,
-"page": "itftennis.com",
-"link": "https://www.itftennis.com/en/tournament/m25-luanda/ang/2026/m-itf-ang-2026-001/"
+"played": true,
+"page": "2026_ITF_Men%27s_World_Tennis_Tour_(October%E2%80%93December)"
 },
 {
 "tour": "ATP",
@@ -23548,13 +23375,12 @@
 "surface": "Hard",
 "start": "2026-10-19",
 "end": "2026-10-25",
-"prize": "$30,000",
+"prize": null,
 "grade": "M25",
 "draw": null,
 "cancelled": false,
-"played": false,
-"page": "itftennis.com",
-"link": "https://www.itftennis.com/en/tournament/m25-mumbai/ind/2026/m-itf-ind-2026-011/"
+"played": true,
+"page": "2026_ITF_Men%27s_World_Tennis_Tour_(October%E2%80%93December)"
 },
 {
 "tour": "ATP",
@@ -23564,14 +23390,13 @@
 "category": "ITF",
 "surface": "Hard",
 "start": "2026-10-19",
-"end": "2026-10-24",
-"prize": "$30,000",
+"end": "2026-10-25",
+"prize": null,
 "grade": "M25",
 "draw": null,
 "cancelled": false,
-"played": false,
-"page": "itftennis.com",
-"link": "https://www.itftennis.com/en/tournament/m25-redbridge/gbr/2026/m-itf-gbr-2026-007/"
+"played": true,
+"page": "2026_ITF_Men%27s_World_Tennis_Tour_(October%E2%80%93December)"
 },
 {
 "tour": "ATP",
@@ -23581,14 +23406,13 @@
 "category": "ITF",
 "surface": "Clay",
 "start": "2026-10-19",
-"end": "2026-10-24",
-"prize": "$30,000",
+"end": "2026-10-25",
+"prize": null,
 "grade": "M25",
 "draw": null,
 "cancelled": false,
-"played": false,
-"page": "itftennis.com",
-"link": "https://www.itftennis.com/en/tournament/m25-santa-margherita-di-pula/ita/2026/m-itf-ita-2026-044/"
+"played": true,
+"page": "2026_ITF_Men%27s_World_Tennis_Tour_(October%E2%80%93December)"
 },
 {
 "tour": "ATP",
@@ -23599,13 +23423,12 @@
 "surface": "Carpet",
 "start": "2026-10-19",
 "end": "2026-10-25",
-"prize": "$30,000",
+"prize": null,
 "grade": "M25",
 "draw": null,
 "cancelled": false,
-"played": false,
-"page": "itftennis.com",
-"link": "https://www.itftennis.com/en/tournament/m25-sarreguemines/fra/2026/m-itf-fra-2026-022/"
+"played": true,
+"page": "2026_ITF_Men%27s_World_Tennis_Tour_(October%E2%80%93December)"
 },
 {
 "tour": "ATP",
@@ -23616,13 +23439,12 @@
 "surface": "Hard",
 "start": "2026-10-19",
 "end": "2026-10-25",
-"prize": "$30,000",
+"prize": null,
 "grade": "M25",
 "draw": null,
 "cancelled": false,
-"played": false,
-"page": "itftennis.com",
-"link": "https://www.itftennis.com/en/tournament/m25-tamworth/aus/2026/m-itf-aus-2026-011/"
+"played": true,
+"page": "2026_ITF_Men%27s_World_Tennis_Tour_(October%E2%80%93December)"
 },
 {
 "tour": "ATP",
@@ -23642,6 +23464,22 @@
 },
 {
 "tour": "WTA",
+"name": "Challenger de Saguenay",
+"city": "Saguenay",
+"country": "Canada",
+"category": "Challenger/125",
+"surface": "Hard",
+"start": "2026-10-19",
+"end": "2026-10-25",
+"prize": null,
+"grade": "W75",
+"draw": null,
+"cancelled": false,
+"played": true,
+"page": "2026_ITF_Women%27s_World_Tennis_Tour_(October%E2%80%93December)"
+},
+{
+"tour": "WTA",
 "name": "Japan Open",
 "city": "Osaka",
 "country": "Japan",
@@ -23649,11 +23487,11 @@
 "surface": "Hard",
 "start": "2026-10-19",
 "end": "2026-10-25",
-"prize": null,
+"prize": "$283,347",
 "grade": null,
 "draw": "32 singles",
 "cancelled": false,
-"played": false,
+"played": true,
 "page": "2026_WTA_Tour"
 },
 {
@@ -23665,11 +23503,11 @@
 "surface": "Hard",
 "start": "2026-10-19",
 "end": "2026-10-25",
-"prize": null,
+"prize": "$1,206,446",
 "grade": null,
 "draw": "28 singles",
 "cancelled": false,
-"played": false,
+"played": true,
 "page": "2026_WTA_Tour"
 },
 {
@@ -23697,13 +23535,12 @@
 "surface": "Hard",
 "start": "2026-10-19",
 "end": "2026-10-25",
-"prize": "$100,000",
+"prize": null,
 "grade": "W100",
 "draw": null,
 "cancelled": false,
-"played": false,
-"page": "itftennis.com",
-"link": "https://www.itftennis.com/en/tournament/w100-wrexham/gbr/2026/w-itf-gbr-2026-012/"
+"played": true,
+"page": "2026_ITF_Women%27s_World_Tennis_Tour_(October%E2%80%93December)"
 },
 {
 "tour": "WTA",
@@ -23714,30 +23551,28 @@
 "surface": "Clay",
 "start": "2026-10-19",
 "end": "2026-10-25",
-"prize": "$15,000",
+"prize": null,
 "grade": "W15",
 "draw": null,
 "cancelled": false,
-"played": false,
-"page": "itftennis.com",
-"link": "https://www.itftennis.com/en/tournament/w15-bol/cro/2026/w-itf-cro-2026-005/"
+"played": true,
+"page": "2026_ITF_Women%27s_World_Tennis_Tour_(October%E2%80%93December)"
 },
 {
 "tour": "WTA",
-"name": "W15 João Pessoa",
-"city": "João Pessoa",
+"name": "W15 Campina Grande",
+"city": "Campina Grande",
 "country": "Brazil",
 "category": "ITF",
 "surface": "Clay",
 "start": "2026-10-19",
 "end": "2026-10-25",
-"prize": "$15,000",
+"prize": null,
 "grade": "W15",
 "draw": null,
 "cancelled": false,
-"played": false,
-"page": "itftennis.com",
-"link": "https://www.itftennis.com/en/tournament/w15-campina-grande/bra/2026/w-itf-bra-2026-015/"
+"played": true,
+"page": "2026_ITF_Women%27s_World_Tennis_Tour_(October%E2%80%93December)"
 },
 {
 "tour": "WTA",
@@ -23748,13 +23583,12 @@
 "surface": "Hard",
 "start": "2026-10-19",
 "end": "2026-10-25",
-"prize": "$15,000",
+"prize": null,
 "grade": "W15",
 "draw": null,
 "cancelled": false,
-"played": false,
-"page": "itftennis.com",
-"link": "https://www.itftennis.com/en/tournament/w15-karlovy-vary/cze/2026/w-itf-cze-2026-007/"
+"played": true,
+"page": "2026_ITF_Women%27s_World_Tennis_Tour_(October%E2%80%93December)"
 },
 {
 "tour": "WTA",
@@ -23765,30 +23599,12 @@
 "surface": "Hard",
 "start": "2026-10-19",
 "end": "2026-10-25",
-"prize": "$15,000",
+"prize": null,
 "grade": "W15",
 "draw": null,
 "cancelled": false,
-"played": false,
-"page": "itftennis.com",
-"link": "https://www.itftennis.com/en/tournament/w15-sharm-elsheikh/egy/2026/w-itf-egy-2026-030/"
-},
-{
-"tour": "WTA",
-"name": "W15 Singapore",
-"city": "Singapore",
-"country": "Singapore",
-"category": "ITF",
-"surface": "Hard",
-"start": "2026-10-19",
-"end": "2026-10-25",
-"prize": "$15,000",
-"grade": "W15",
-"draw": null,
-"cancelled": false,
-"played": false,
-"page": "itftennis.com",
-"link": "https://www.itftennis.com/en/tournament/w15-singapore/sgp/2026/w-itf-sgp-2026-004/"
+"played": true,
+"page": "2026_ITF_Women%27s_World_Tennis_Tour_(October%E2%80%93December)"
 },
 {
 "tour": "WTA",
@@ -23799,13 +23615,12 @@
 "surface": "Hard",
 "start": "2026-10-19",
 "end": "2026-10-25",
-"prize": "$15,000",
+"prize": null,
 "grade": "W15",
 "draw": null,
 "cancelled": false,
-"played": false,
-"page": "itftennis.com",
-"link": "https://www.itftennis.com/en/tournament/w15-villena/esp/2026/w-itf-esp-2026-032/"
+"played": true,
+"page": "2026_ITF_Women%27s_World_Tennis_Tour_(October%E2%80%93December)"
 },
 {
 "tour": "WTA",
@@ -23816,30 +23631,28 @@
 "surface": "Hard",
 "start": "2026-10-19",
 "end": "2026-10-25",
-"prize": "$30,000",
+"prize": null,
 "grade": "W35",
 "draw": null,
 "cancelled": false,
-"played": false,
-"page": "itftennis.com",
-"link": "https://www.itftennis.com/en/tournament/w35-bakersfield-ca/usa/2026/w-itf-usa-2026-057/"
+"played": true,
+"page": "2026_ITF_Women%27s_World_Tennis_Tour_(October%E2%80%93December)"
 },
 {
 "tour": "WTA",
-"name": "W35 Loule",
-"city": "Loule",
+"name": "W35 Loulé",
+"city": "Loulé",
 "country": "Portugal",
 "category": "ITF",
 "surface": "Hard",
 "start": "2026-10-19",
 "end": "2026-10-25",
-"prize": "$30,000",
+"prize": null,
 "grade": "W35",
 "draw": null,
 "cancelled": false,
-"played": false,
-"page": "itftennis.com",
-"link": "https://www.itftennis.com/en/tournament/w35-loule/por/2026/w-itf-por-2026-016/"
+"played": true,
+"page": "2026_ITF_Women%27s_World_Tennis_Tour_(October%E2%80%93December)"
 },
 {
 "tour": "WTA",
@@ -23850,13 +23663,12 @@
 "surface": "Hard",
 "start": "2026-10-19",
 "end": "2026-10-25",
-"prize": "$30,000",
+"prize": null,
 "grade": "W35",
 "draw": null,
 "cancelled": false,
-"played": false,
-"page": "itftennis.com",
-"link": "https://www.itftennis.com/en/tournament/w35-monastir/tun/2026/w-itf-tun-2026-038/"
+"played": true,
+"page": "2026_ITF_Women%27s_World_Tennis_Tour_(October%E2%80%93December)"
 },
 {
 "tour": "WTA",
@@ -23867,13 +23679,12 @@
 "surface": "Hard",
 "start": "2026-10-19",
 "end": "2026-10-25",
-"prize": "$30,000",
+"prize": null,
 "grade": "W35",
 "draw": null,
 "cancelled": false,
-"played": false,
-"page": "itftennis.com",
-"link": "https://www.itftennis.com/en/tournament/w35-qian-daohu/chn/2026/w-itf-chn-2026-029/"
+"played": true,
+"page": "2026_ITF_Women%27s_World_Tennis_Tour_(October%E2%80%93December)"
 },
 {
 "tour": "WTA",
@@ -23884,13 +23695,12 @@
 "surface": "Clay",
 "start": "2026-10-19",
 "end": "2026-10-25",
-"prize": "$30,000",
+"prize": null,
 "grade": "W35",
 "draw": null,
 "cancelled": false,
-"played": false,
-"page": "itftennis.com",
-"link": "https://www.itftennis.com/en/tournament/w35-santa-margherita-di-pula/ita/2026/w-itf-ita-2026-037/"
+"played": true,
+"page": "2026_ITF_Women%27s_World_Tennis_Tour_(October%E2%80%93December)"
 },
 {
 "tour": "WTA",
@@ -23901,13 +23711,12 @@
 "surface": "Hard",
 "start": "2026-10-19",
 "end": "2026-10-25",
-"prize": "$30,000",
+"prize": null,
 "grade": "W35",
 "draw": null,
 "cancelled": false,
-"played": false,
-"page": "itftennis.com",
-"link": "https://www.itftennis.com/en/tournament/w35-sydney/aus/2026/w-itf-aus-2026-016/"
+"played": true,
+"page": "2026_ITF_Women%27s_World_Tennis_Tour_(October%E2%80%93December)"
 },
 {
 "tour": "WTA",
@@ -23918,13 +23727,12 @@
 "surface": "Hard",
 "start": "2026-10-19",
 "end": "2026-10-25",
-"prize": "$40,000",
+"prize": null,
 "grade": "W50",
 "draw": null,
 "cancelled": false,
-"played": false,
-"page": "itftennis.com",
-"link": "https://www.itftennis.com/en/tournament/w50-austin/usa/2026/w-itf-usa-2026-052/"
+"played": true,
+"page": "2026_ITF_Women%27s_World_Tennis_Tour_(October%E2%80%93December)"
 },
 {
 "tour": "WTA",
@@ -23935,30 +23743,12 @@
 "surface": "Hard",
 "start": "2026-10-19",
 "end": "2026-10-25",
-"prize": "$40,000",
+"prize": null,
 "grade": "W50",
 "draw": null,
 "cancelled": false,
-"played": false,
-"page": "itftennis.com",
-"link": "https://www.itftennis.com/en/tournament/w50-cherbourg-en-cotentin/fra/2026/w-itf-fra-2026-030/"
-},
-{
-"tour": "WTA",
-"name": "W75 Saguenay",
-"city": "Saguenay",
-"country": "Canada",
-"category": "ITF",
-"surface": "Hard",
-"start": "2026-10-19",
-"end": "2026-10-25",
-"prize": "$60,000",
-"grade": "W75",
-"draw": null,
-"cancelled": false,
-"played": false,
-"page": "itftennis.com",
-"link": "https://www.itftennis.com/en/tournament/w75-saguenay/can/2026/w-itf-can-2026-004/"
+"played": true,
+"page": "2026_ITF_Women%27s_World_Tennis_Tour_(October%E2%80%93December)"
 },
 {
 "tour": "ATP",
@@ -24017,13 +23807,12 @@
 "surface": "Hard",
 "start": "2026-10-26",
 "end": "2026-11-01",
-"prize": "$15,000",
+"prize": null,
 "grade": "M15",
 "draw": null,
 "cancelled": false,
-"played": false,
-"page": "itftennis.com",
-"link": "https://www.itftennis.com/en/tournament/m15-fergana/uzb/2026/m-itf-uzb-2026-001/"
+"played": true,
+"page": "2026_ITF_Men%27s_World_Tennis_Tour_(October%E2%80%93December)"
 },
 {
 "tour": "ATP",
@@ -24034,13 +23823,12 @@
 "surface": "Hard",
 "start": "2026-10-26",
 "end": "2026-11-01",
-"prize": "$15,000",
+"prize": null,
 "grade": "M15",
 "draw": null,
 "cancelled": false,
 "played": false,
-"page": "itftennis.com",
-"link": "https://www.itftennis.com/en/tournament/m15-heraklion/gre/2026/m-itf-gre-2026-014/"
+"page": "2026_ITF_Men%27s_World_Tennis_Tour_(October%E2%80%93December)"
 },
 {
 "tour": "ATP",
@@ -24051,30 +23839,28 @@
 "surface": "Clay",
 "start": "2026-10-26",
 "end": "2026-11-01",
-"prize": "$15,000",
+"prize": null,
 "grade": "M15",
 "draw": null,
 "cancelled": false,
 "played": false,
-"page": "itftennis.com",
-"link": "https://www.itftennis.com/en/tournament/m15-joao-pessoa/bra/2026/m-itf-bra-2026-019/"
+"page": "2026_ITF_Men%27s_World_Tennis_Tour_(October%E2%80%93December)"
 },
 {
 "tour": "ATP",
-"name": "M15 Mazatlan",
-"city": "Mazatlan",
+"name": "M15 Mazatlán",
+"city": "Mazatlán",
 "country": "Mexico",
 "category": "ITF",
 "surface": "Hard",
 "start": "2026-10-26",
-"end": "2026-10-31",
-"prize": "$15,000",
+"end": "2026-11-01",
+"prize": null,
 "grade": "M15",
 "draw": null,
 "cancelled": false,
-"played": false,
-"page": "itftennis.com",
-"link": "https://www.itftennis.com/en/tournament/m15-mazatlan/mex/2026/m-itf-mex-2026-007/"
+"played": true,
+"page": "2026_ITF_Men%27s_World_Tennis_Tour_(October%E2%80%93December)"
 },
 {
 "tour": "ATP",
@@ -24085,13 +23871,12 @@
 "surface": "Hard",
 "start": "2026-10-26",
 "end": "2026-11-01",
-"prize": "$15,000",
+"prize": null,
 "grade": "M15",
 "draw": null,
 "cancelled": false,
-"played": false,
-"page": "itftennis.com",
-"link": "https://www.itftennis.com/en/tournament/m15-monastir/tun/2026/m-itf-tun-2026-043/"
+"played": true,
+"page": "2026_ITF_Men%27s_World_Tennis_Tour_(October%E2%80%93December)"
 },
 {
 "tour": "ATP",
@@ -24102,30 +23887,12 @@
 "surface": "Hard",
 "start": "2026-10-26",
 "end": "2026-11-01",
-"prize": "$15,000",
+"prize": null,
 "grade": "M15",
 "draw": null,
 "cancelled": false,
 "played": false,
-"page": "itftennis.com",
-"link": "https://www.itftennis.com/en/tournament/m15-pembroke/ber/2026/m-itf-ber-2026-001/"
-},
-{
-"tour": "ATP",
-"name": "M15 Selva Gardena",
-"city": "Selva Gardena",
-"country": "Italy",
-"category": "ITF",
-"surface": "Hard",
-"start": "2026-10-26",
-"end": "2026-11-01",
-"prize": "$15,000",
-"grade": "M15",
-"draw": null,
-"cancelled": false,
-"played": false,
-"page": "itftennis.com",
-"link": "https://www.itftennis.com/en/tournament/m15-selva-gardena/ita/2026/m-itf-ita-2026-038/"
+"page": "2026_ITF_Men%27s_World_Tennis_Tour_(October%E2%80%93December)"
 },
 {
 "tour": "ATP",
@@ -24136,13 +23903,12 @@
 "surface": "Hard",
 "start": "2026-10-26",
 "end": "2026-11-01",
-"prize": "$15,000",
+"prize": null,
 "grade": "M15",
 "draw": null,
 "cancelled": false,
-"played": false,
-"page": "itftennis.com",
-"link": "https://www.itftennis.com/en/tournament/m15-sharm-elsheikh/egy/2026/m-itf-egy-2026-030/"
+"played": true,
+"page": "2026_ITF_Men%27s_World_Tennis_Tour_(October%E2%80%93December)"
 },
 {
 "tour": "ATP",
@@ -24163,6 +23929,22 @@
 },
 {
 "tour": "ATP",
+"name": "M15 Sëlva Gardena",
+"city": "Sëlva Gardena",
+"country": "Italy",
+"category": "ITF",
+"surface": "Hard",
+"start": "2026-10-26",
+"end": "2026-11-01",
+"prize": null,
+"grade": "M15",
+"draw": null,
+"cancelled": false,
+"played": true,
+"page": "2026_ITF_Men%27s_World_Tennis_Tour_(October%E2%80%93December)"
+},
+{
+"tour": "ATP",
 "name": "M15 Yanagawa",
 "city": "Yanagawa",
 "country": "Japan",
@@ -24170,30 +23952,12 @@
 "surface": "Hard",
 "start": "2026-10-26",
 "end": "2026-11-01",
-"prize": "$15,000",
+"prize": null,
 "grade": "M15",
 "draw": null,
 "cancelled": false,
-"played": false,
-"page": "itftennis.com",
-"link": "https://www.itftennis.com/en/tournament/m15-yanagawa-city/jpn/2026/m-itf-jpn-2026-014/"
-},
-{
-"tour": "ATP",
-"name": "M25 Lagos",
-"city": "Lagos",
-"country": "Nigeria",
-"category": "ITF",
-"surface": "Hard",
-"start": "2026-10-26",
-"end": "2026-10-31",
-"prize": "$30,000",
-"grade": "M25",
-"draw": null,
-"cancelled": true,
-"played": false,
-"page": "itftennis.com",
-"link": "https://www.itftennis.com/en/tournament/m25-lagos/ngr/2026/m-itf-ngr-2026-001/"
+"played": true,
+"page": "2026_ITF_Men%27s_World_Tennis_Tour_(October%E2%80%93December)"
 },
 {
 "tour": "ATP",
@@ -24204,13 +23968,12 @@
 "surface": "Hard",
 "start": "2026-10-26",
 "end": "2026-11-01",
-"prize": "$30,000",
+"prize": null,
 "grade": "M25",
 "draw": null,
 "cancelled": false,
 "played": false,
-"page": "itftennis.com",
-"link": "https://www.itftennis.com/en/tournament/m25-las-vegas-nv/usa/2026/m-itf-usa-2026-040/"
+"page": "2026_ITF_Men%27s_World_Tennis_Tour_(October%E2%80%93December)"
 },
 {
 "tour": "ATP",
@@ -24221,13 +23984,12 @@
 "surface": "Hard",
 "start": "2026-10-26",
 "end": "2026-11-01",
-"prize": "$30,000",
+"prize": null,
 "grade": "M25",
 "draw": null,
 "cancelled": false,
 "played": false,
-"page": "itftennis.com",
-"link": "https://www.itftennis.com/en/tournament/m25-malta/mlt/2026/m-itf-mlt-2026-001/"
+"page": "2026_ITF_Men%27s_World_Tennis_Tour_(October%E2%80%93December)"
 },
 {
 "tour": "ATP",
@@ -24238,13 +24000,12 @@
 "surface": "Hard",
 "start": "2026-10-26",
 "end": "2026-11-01",
-"prize": "$30,000",
+"prize": null,
 "grade": "M25",
 "draw": null,
 "cancelled": false,
 "played": false,
-"page": "itftennis.com",
-"link": "https://www.itftennis.com/en/tournament/m25-norman-ok/usa/2026/m-itf-usa-2026-044/"
+"page": "2026_ITF_Men%27s_World_Tennis_Tour_(October%E2%80%93December)"
 },
 {
 "tour": "ATP",
@@ -24255,13 +24016,12 @@
 "surface": "Hard",
 "start": "2026-10-26",
 "end": "2026-11-01",
-"prize": "$30,000",
+"prize": null,
 "grade": "M25",
 "draw": null,
 "cancelled": false,
-"played": false,
-"page": "itftennis.com",
-"link": "https://www.itftennis.com/en/tournament/m25-sheffield/gbr/2026/m-itf-gbr-2026-008/"
+"played": true,
+"page": "2026_ITF_Men%27s_World_Tennis_Tour_(October%E2%80%93December)"
 },
 {
 "tour": "ATP",
@@ -24272,17 +24032,16 @@
 "surface": "Hard",
 "start": "2026-10-26",
 "end": "2026-11-01",
-"prize": "$30,000",
+"prize": null,
 "grade": "M25",
 "draw": null,
 "cancelled": false,
-"played": false,
-"page": "itftennis.com",
-"link": "https://www.itftennis.com/en/tournament/m25-tamworth/aus/2026/m-itf-aus-2026-012/"
+"played": true,
+"page": "2026_ITF_Men%27s_World_Tennis_Tour_(October%E2%80%93December)"
 },
 {
 "tour": "ATP",
-"name": "Ningbo Open",
+"name": "Ningbo Challenger",
 "city": "Ningbo",
 "country": "China",
 "category": "Challenger/125",
@@ -24293,7 +24052,7 @@
 "grade": null,
 "draw": "32 singles",
 "cancelled": false,
-"played": false,
+"played": true,
 "page": "2026_ATP_Challenger_Tour"
 },
 {
@@ -24309,7 +24068,7 @@
 "grade": null,
 "draw": "32 singles",
 "cancelled": false,
-"played": false,
+"played": true,
 "page": "2026_ATP_Challenger_Tour"
 },
 {
@@ -24337,7 +24096,7 @@
 "surface": "Hard",
 "start": "2026-10-26",
 "end": "2026-11-01",
-"prize": "€2,797,985",
+"prize": "€2,584,155",
 "grade": null,
 "draw": "32 singles",
 "cancelled": false,
@@ -24353,7 +24112,7 @@
 "surface": "Hard",
 "start": "2026-10-26",
 "end": "2026-11-01",
-"prize": "€2,584,155",
+"prize": "€2,797,985",
 "grade": null,
 "draw": "32 singles",
 "cancelled": false,
@@ -24378,6 +24137,22 @@
 },
 {
 "tour": "WTA",
+"name": "GB Pro-Series Glasgow",
+"city": "Glasgow",
+"country": "United Kingdom",
+"category": "ITF",
+"surface": "Hard",
+"start": "2026-10-26",
+"end": "2026-11-01",
+"prize": null,
+"grade": "W75",
+"draw": null,
+"cancelled": false,
+"played": false,
+"page": "2026_ITF_Women%27s_World_Tennis_Tour_(October%E2%80%93December)"
+},
+{
+"tour": "WTA",
 "name": "Guangzhou Open",
 "city": "Guangzhou",
 "country": "China",
@@ -24385,12 +24160,44 @@
 "surface": "Hard",
 "start": "2026-10-26",
 "end": "2026-11-01",
-"prize": null,
+"prize": "$283,347",
 "grade": null,
 "draw": "32 singles",
 "cancelled": false,
-"played": false,
+"played": true,
 "page": "2026_WTA_Tour"
+},
+{
+"tour": "WTA",
+"name": "Internationaux Féminins de la Vienne",
+"city": "Poitiers",
+"country": "France",
+"category": "ITF",
+"surface": "Hard",
+"start": "2026-10-26",
+"end": "2026-11-01",
+"prize": null,
+"grade": "W75",
+"draw": null,
+"cancelled": false,
+"played": false,
+"page": "2026_ITF_Women%27s_World_Tennis_Tour_(October%E2%80%93December)"
+},
+{
+"tour": "WTA",
+"name": "NBTX Open",
+"city": "New Braunfels",
+"country": "United States",
+"category": "ITF",
+"surface": "Hard",
+"start": "2026-10-26",
+"end": "2026-11-01",
+"prize": null,
+"grade": "W100",
+"draw": null,
+"cancelled": false,
+"played": false,
+"page": "2026_ITF_Women%27s_World_Tennis_Tour_(October%E2%80%93December)"
 },
 {
 "tour": "WTA",
@@ -24401,11 +24208,11 @@
 "surface": "Hard",
 "start": "2026-10-26",
 "end": "2026-11-01",
-"prize": null,
+"prize": "$1,206,446",
 "grade": null,
 "draw": "28 singles",
 "cancelled": false,
-"played": false,
+"played": true,
 "page": "2026_WTA_Tour"
 },
 {
@@ -24426,6 +24233,22 @@
 },
 {
 "tour": "WTA",
+"name": "Tevlin Women's Challenger",
+"city": "Toronto",
+"country": "Canada",
+"category": "Challenger/125",
+"surface": "Hard",
+"start": "2026-10-26",
+"end": "2026-11-01",
+"prize": null,
+"grade": "W75",
+"draw": null,
+"cancelled": false,
+"played": false,
+"page": "2026_ITF_Women%27s_World_Tennis_Tour_(October%E2%80%93December)"
+},
+{
+"tour": "WTA",
 "name": "Valle D'Aosta Ladies Open",
 "city": "Courmayeur",
 "country": "Italy",
@@ -24433,29 +24256,12 @@
 "surface": "Hard",
 "start": "2026-10-26",
 "end": "2026-11-01",
-"prize": "$115,000",
+"prize": "€100,000",
 "grade": null,
 "draw": "32 singles",
 "cancelled": false,
 "played": false,
 "page": "2026_WTA_125_tournaments"
-},
-{
-"tour": "WTA",
-"name": "W100 New Braunfels",
-"city": "New Braunfels",
-"country": "United States",
-"category": "ITF",
-"surface": "Hard",
-"start": "2026-10-26",
-"end": "2026-11-01",
-"prize": "$100,000",
-"grade": "W100",
-"draw": null,
-"cancelled": false,
-"played": false,
-"page": "itftennis.com",
-"link": "https://www.itftennis.com/en/tournament/w100-new-braunfels-tx/usa/2026/w-itf-usa-2026-056/"
 },
 {
 "tour": "WTA",
@@ -24466,13 +24272,12 @@
 "surface": "Hard",
 "start": "2026-10-26",
 "end": "2026-11-01",
-"prize": "$15,000",
+"prize": null,
 "grade": "W15",
 "draw": null,
 "cancelled": false,
-"played": false,
-"page": "itftennis.com",
-"link": "https://www.itftennis.com/en/tournament/w15-essen/ger/2026/w-itf-ger-2026-015/"
+"played": true,
+"page": "2026_ITF_Women%27s_World_Tennis_Tour_(October%E2%80%93December)"
 },
 {
 "tour": "WTA",
@@ -24483,13 +24288,12 @@
 "surface": "Hard",
 "start": "2026-10-26",
 "end": "2026-11-01",
-"prize": "$15,000",
+"prize": null,
 "grade": "W15",
 "draw": null,
 "cancelled": false,
-"played": false,
-"page": "itftennis.com",
-"link": "https://www.itftennis.com/en/tournament/w15-monastir/tun/2026/w-itf-tun-2026-039/"
+"played": true,
+"page": "2026_ITF_Women%27s_World_Tennis_Tour_(October%E2%80%93December)"
 },
 {
 "tour": "WTA",
@@ -24500,13 +24304,12 @@
 "surface": "Clay",
 "start": "2026-10-26",
 "end": "2026-11-01",
-"prize": "$15,000",
+"prize": null,
 "grade": "W15",
 "draw": null,
 "cancelled": false,
 "played": false,
-"page": "itftennis.com",
-"link": "https://www.itftennis.com/en/tournament/w15-neuquen/arg/2026/w-itf-arg-2026-015/"
+"page": "2026_ITF_Women%27s_World_Tennis_Tour_(October%E2%80%93December)"
 },
 {
 "tour": "WTA",
@@ -24517,13 +24320,12 @@
 "surface": "Hard",
 "start": "2026-10-26",
 "end": "2026-11-01",
-"prize": "$15,000",
+"prize": null,
 "grade": "W15",
 "draw": null,
 "cancelled": false,
-"played": false,
-"page": "itftennis.com",
-"link": "https://www.itftennis.com/en/tournament/w15-sharm-elsheikh/egy/2026/w-itf-egy-2026-031/"
+"played": true,
+"page": "2026_ITF_Women%27s_World_Tennis_Tour_(October%E2%80%93December)"
 },
 {
 "tour": "WTA",
@@ -24551,13 +24353,12 @@
 "surface": "Clay",
 "start": "2026-10-26",
 "end": "2026-11-01",
-"prize": "$15,000",
+"prize": null,
 "grade": "W15",
 "draw": null,
 "cancelled": false,
 "played": false,
-"page": "itftennis.com",
-"link": "https://www.itftennis.com/en/tournament/w15-sumter-sc/usa/2026/w-itf-usa-2026-055/"
+"page": "2026_ITF_Women%27s_World_Tennis_Tour_(October%E2%80%93December)"
 },
 {
 "tour": "WTA",
@@ -24568,13 +24369,12 @@
 "surface": "Hard",
 "start": "2026-10-26",
 "end": "2026-11-01",
-"prize": "$15,000",
+"prize": null,
 "grade": "W15",
 "draw": null,
 "cancelled": false,
 "played": false,
-"page": "itftennis.com",
-"link": "https://www.itftennis.com/en/tournament/w15-taby/swe/2026/w-itf-swe-2026-004/"
+"page": "2026_ITF_Women%27s_World_Tennis_Tour_(October%E2%80%93December)"
 },
 {
 "tour": "WTA",
@@ -24602,30 +24402,12 @@
 "surface": "Hard",
 "start": "2026-10-26",
 "end": "2026-11-01",
-"prize": "$30,000",
+"prize": null,
 "grade": "W35",
 "draw": null,
 "cancelled": false,
-"played": false,
-"page": "itftennis.com",
-"link": "https://www.itftennis.com/en/tournament/w35-kunshan/chn/2026/w-itf-chn-2026-036/"
-},
-{
-"tour": "WTA",
-"name": "W35 Lagos",
-"city": "Lagos",
-"country": "Nigeria",
-"category": "ITF",
-"surface": "Hard",
-"start": "2026-10-26",
-"end": "2026-10-31",
-"prize": "$30,000",
-"grade": "W35",
-"draw": null,
-"cancelled": true,
-"played": false,
-"page": "itftennis.com",
-"link": "https://www.itftennis.com/en/tournament/w35-lagos-(cancelled)/ngr/2026/w-itf-ngr-2026-004/"
+"played": true,
+"page": "2026_ITF_Women%27s_World_Tennis_Tour_(October%E2%80%93December)"
 },
 {
 "tour": "WTA",
@@ -24636,13 +24418,12 @@
 "surface": "Hard",
 "start": "2026-10-26",
 "end": "2026-11-01",
-"prize": "$30,000",
+"prize": null,
 "grade": "W35",
 "draw": null,
 "cancelled": false,
 "played": false,
-"page": "itftennis.com",
-"link": "https://www.itftennis.com/en/tournament/w35-malta/mlt/2026/w-itf-mlt-2026-001/"
+"page": "2026_ITF_Women%27s_World_Tennis_Tour_(October%E2%80%93December)"
 },
 {
 "tour": "WTA",
@@ -24653,13 +24434,12 @@
 "surface": "Hard",
 "start": "2026-10-26",
 "end": "2026-11-01",
-"prize": "$30,000",
+"prize": null,
 "grade": "W35",
 "draw": null,
 "cancelled": false,
 "played": false,
-"page": "itftennis.com",
-"link": "https://www.itftennis.com/en/tournament/w35-norman-ok/usa/2026/w-itf-usa-2026-054/"
+"page": "2026_ITF_Women%27s_World_Tennis_Tour_(October%E2%80%93December)"
 },
 {
 "tour": "WTA",
@@ -24670,30 +24450,28 @@
 "surface": "Hard",
 "start": "2026-10-26",
 "end": "2026-11-01",
-"prize": "$30,000",
+"prize": null,
 "grade": "W35",
 "draw": null,
 "cancelled": false,
-"played": false,
-"page": "itftennis.com",
-"link": "https://www.itftennis.com/en/tournament/w35-sydney/aus/2026/w-itf-aus-2026-017/"
+"played": true,
+"page": "2026_ITF_Women%27s_World_Tennis_Tour_(October%E2%80%93December)"
 },
 {
 "tour": "WTA",
 "name": "W50 Istanbul",
 "city": "Istanbul",
-"country": "Turkey",
+"country": "Türkiye",
 "category": "ITF",
 "surface": "Hard",
 "start": "2026-10-26",
 "end": "2026-11-01",
-"prize": "$40,000",
+"prize": null,
 "grade": "W50",
 "draw": null,
 "cancelled": false,
 "played": false,
-"page": "itftennis.com",
-"link": "https://www.itftennis.com/en/tournament/w50-istanbul/tur/2026/w-itf-tur-2026-035/"
+"page": "2026_ITF_Women%27s_World_Tennis_Tour_(October%E2%80%93December)"
 },
 {
 "tour": "WTA",
@@ -24704,47 +24482,12 @@
 "surface": "Hard",
 "start": "2026-10-26",
 "end": "2026-11-01",
-"prize": "$40,000",
+"prize": null,
 "grade": "W50",
 "draw": null,
 "cancelled": false,
-"played": false,
-"page": "itftennis.com",
-"link": "https://www.itftennis.com/en/tournament/w50-morelia/mex/2026/w-itf-mex-2026-011/"
-},
-{
-"tour": "WTA",
-"name": "W75 Glasgow",
-"city": "Glasgow",
-"country": "United Kingdom",
-"category": "ITF",
-"surface": "Hard",
-"start": "2026-10-26",
-"end": "2026-11-01",
-"prize": "$60,000",
-"grade": "W75",
-"draw": null,
-"cancelled": false,
-"played": false,
-"page": "itftennis.com",
-"link": "https://www.itftennis.com/en/tournament/w75-glasgow/gbr/2026/w-itf-gbr-2026-013/"
-},
-{
-"tour": "WTA",
-"name": "W75 Poitiers",
-"city": "Poitiers",
-"country": "France",
-"category": "ITF",
-"surface": "Hard",
-"start": "2026-10-26",
-"end": "2026-11-01",
-"prize": "$60,000",
-"grade": "W75",
-"draw": null,
-"cancelled": false,
-"played": false,
-"page": "itftennis.com",
-"link": "https://www.itftennis.com/en/tournament/w75-poitiers/fra/2026/w-itf-fra-2026-026/"
+"played": true,
+"page": "2026_ITF_Women%27s_World_Tennis_Tour_(October%E2%80%93December)"
 },
 {
 "tour": "WTA",
@@ -24815,18 +24558,17 @@
 "tour": "ATP",
 "name": "M15 Antalya",
 "city": "Antalya",
-"country": "Turkey",
+"country": "Türkiye",
 "category": "ITF",
 "surface": "Clay",
 "start": "2026-11-02",
 "end": "2026-11-08",
-"prize": "$15,000",
+"prize": null,
 "grade": "M15",
 "draw": null,
 "cancelled": false,
 "played": false,
-"page": "itftennis.com",
-"link": "https://www.itftennis.com/en/tournament/m15-antalya/tur/2026/m-itf-tur-2026-027/"
+"page": "2026_ITF_Men%27s_World_Tennis_Tour_(October%E2%80%93December)"
 },
 {
 "tour": "ATP",
@@ -24837,13 +24579,12 @@
 "surface": "Hard",
 "start": "2026-11-02",
 "end": "2026-11-08",
-"prize": "$15,000",
+"prize": null,
 "grade": "M15",
 "draw": null,
 "cancelled": false,
 "played": false,
-"page": "itftennis.com",
-"link": "https://www.itftennis.com/en/tournament/m15-fergana/uzb/2026/m-itf-uzb-2026-002/"
+"page": "2026_ITF_Men%27s_World_Tennis_Tour_(October%E2%80%93December)"
 },
 {
 "tour": "ATP",
@@ -24854,13 +24595,28 @@
 "surface": "Clay",
 "start": "2026-11-02",
 "end": "2026-11-08",
-"prize": "$15,000",
+"prize": null,
 "grade": "M15",
 "draw": null,
 "cancelled": false,
 "played": false,
-"page": "itftennis.com",
-"link": "https://www.itftennis.com/en/tournament/m15-hilton-head-island-sc/usa/2026/m-itf-usa-2026-048/"
+"page": "2026_ITF_Men%27s_World_Tennis_Tour_(October%E2%80%93December)"
+},
+{
+"tour": "ATP",
+"name": "M15 Ma'anshan",
+"city": "Ma'anshan",
+"country": "China",
+"category": "ITF",
+"surface": "Hard",
+"start": "2026-11-02",
+"end": "2026-11-08",
+"prize": null,
+"grade": "M15",
+"draw": null,
+"cancelled": false,
+"played": false,
+"page": "2026_ITF_Men%27s_World_Tennis_Tour_(October%E2%80%93December)"
 },
 {
 "tour": "ATP",
@@ -24888,13 +24644,12 @@
 "surface": "Hard",
 "start": "2026-11-02",
 "end": "2026-11-08",
-"prize": "$15,000",
+"prize": null,
 "grade": "M15",
 "draw": null,
 "cancelled": false,
 "played": false,
-"page": "itftennis.com",
-"link": "https://www.itftennis.com/en/tournament/m15-monastir/tun/2026/m-itf-tun-2026-044/"
+"page": "2026_ITF_Men%27s_World_Tennis_Tour_(October%E2%80%93December)"
 },
 {
 "tour": "ATP",
@@ -24905,13 +24660,12 @@
 "surface": "Hard",
 "start": "2026-11-02",
 "end": "2026-11-08",
-"prize": "$15,000",
+"prize": null,
 "grade": "M15",
 "draw": null,
 "cancelled": false,
 "played": false,
-"page": "itftennis.com",
-"link": "https://www.itftennis.com/en/tournament/m15-pembroke/ber/2026/m-itf-ber-2026-002/"
+"page": "2026_ITF_Men%27s_World_Tennis_Tour_(October%E2%80%93December)"
 },
 {
 "tour": "ATP",
@@ -24922,13 +24676,12 @@
 "surface": "Hard",
 "start": "2026-11-02",
 "end": "2026-11-08",
-"prize": "$15,000",
+"prize": null,
 "grade": "M15",
 "draw": null,
 "cancelled": false,
 "played": false,
-"page": "itftennis.com",
-"link": "https://www.itftennis.com/en/tournament/m15-salvador/bra/2026/m-itf-bra-2026-015/"
+"page": "2026_ITF_Men%27s_World_Tennis_Tour_(October%E2%80%93December)"
 },
 {
 "tour": "ATP",
@@ -24939,13 +24692,12 @@
 "surface": "Clay",
 "start": "2026-11-02",
 "end": "2026-11-08",
-"prize": "$15,000",
+"prize": null,
 "grade": "M15",
 "draw": null,
 "cancelled": false,
 "played": false,
-"page": "itftennis.com",
-"link": "https://www.itftennis.com/en/tournament/m15-san-gregorio-di-catania/ita/2026/m-itf-ita-2026-031/"
+"page": "2026_ITF_Men%27s_World_Tennis_Tour_(October%E2%80%93December)"
 },
 {
 "tour": "ATP",
@@ -24956,13 +24708,12 @@
 "surface": "Hard",
 "start": "2026-11-02",
 "end": "2026-11-08",
-"prize": "$15,000",
+"prize": null,
 "grade": "M15",
 "draw": null,
 "cancelled": false,
 "played": false,
-"page": "itftennis.com",
-"link": "https://www.itftennis.com/en/tournament/m15-sharm-elsheikh/egy/2026/m-itf-egy-2026-031/"
+"page": "2026_ITF_Men%27s_World_Tennis_Tour_(October%E2%80%93December)"
 },
 {
 "tour": "ATP",
@@ -24973,13 +24724,12 @@
 "surface": "Hard",
 "start": "2026-11-02",
 "end": "2026-11-08",
-"prize": "$15,000",
+"prize": null,
 "grade": "M15",
 "draw": null,
 "cancelled": false,
 "played": false,
-"page": "itftennis.com",
-"link": "https://www.itftennis.com/en/tournament/m15-trois-rivieres/can/2026/m-itf-can-2026-004/"
+"page": "2026_ITF_Men%27s_World_Tennis_Tour_(October%E2%80%93December)"
 },
 {
 "tour": "ATP",
@@ -24989,14 +24739,13 @@
 "category": "ITF",
 "surface": "Clay",
 "start": "2026-11-02",
-"end": "2026-11-07",
-"prize": "$30,000",
+"end": "2026-11-08",
+"prize": null,
 "grade": "M25",
 "draw": null,
 "cancelled": false,
 "played": false,
-"page": "itftennis.com",
-"link": "https://www.itftennis.com/en/tournament/m25-guadalajara/mex/2026/m-itf-mex-2026-010/"
+"page": "2026_ITF_Men%27s_World_Tennis_Tour_(October%E2%80%93December)"
 },
 {
 "tour": "ATP",
@@ -25007,13 +24756,12 @@
 "surface": "Hard",
 "start": "2026-11-02",
 "end": "2026-11-08",
-"prize": "$30,000",
+"prize": null,
 "grade": "M25",
 "draw": null,
 "cancelled": false,
 "played": false,
-"page": "itftennis.com",
-"link": "https://www.itftennis.com/en/tournament/m25-harlingen-tx/usa/2026/m-itf-usa-2026-047/"
+"page": "2026_ITF_Men%27s_World_Tennis_Tour_(October%E2%80%93December)"
 },
 {
 "tour": "ATP",
@@ -25024,13 +24772,12 @@
 "surface": "Hard",
 "start": "2026-11-02",
 "end": "2026-11-08",
-"prize": "$30,000",
+"prize": null,
 "grade": "M25",
 "draw": null,
 "cancelled": false,
 "played": false,
-"page": "itftennis.com",
-"link": "https://www.itftennis.com/en/tournament/m25-heraklion/gre/2026/m-itf-gre-2026-015/"
+"page": "2026_ITF_Men%27s_World_Tennis_Tour_(October%E2%80%93December)"
 },
 {
 "tour": "ATP",
@@ -25058,13 +24805,12 @@
 "surface": "Clay",
 "start": "2026-11-02",
 "end": "2026-11-08",
-"prize": "$30,000",
+"prize": null,
 "grade": "M25",
 "draw": null,
 "cancelled": false,
 "played": false,
-"page": "itftennis.com",
-"link": "https://www.itftennis.com/en/tournament/m25-valencia/esp/2026/m-itf-esp-2026-050/"
+"page": "2026_ITF_Men%27s_World_Tennis_Tour_(October%E2%80%93December)"
 },
 {
 "tour": "ATP",
@@ -25116,7 +24862,7 @@
 },
 {
 "tour": "ATP",
-"name": "Taranto Challenger",
+"name": "Taranto Tennis Cup",
 "city": "Taranto",
 "country": "Italy",
 "category": "Challenger/125",
@@ -25139,11 +24885,11 @@
 "surface": "Hard",
 "start": "2026-11-02",
 "end": "2026-11-08",
-"prize": "$115,000",
+"prize": null,
 "grade": null,
-"draw": "32 singles",
-"cancelled": false,
-"played": false,
+"draw": null,
+"cancelled": true,
+"played": null,
 "page": "2026_WTA_125_tournaments"
 },
 {
@@ -25164,22 +24910,6 @@
 },
 {
 "tour": "WTA",
-"name": "Cali Open",
-"city": "Cali",
-"country": "Colombia",
-"category": "Challenger/125",
-"surface": "Clay",
-"start": "2026-11-02",
-"end": "2026-11-08",
-"prize": "$115,000",
-"grade": null,
-"draw": "32 singles",
-"cancelled": false,
-"played": false,
-"page": "2026_WTA_125_tournaments"
-},
-{
-"tour": "WTA",
 "name": "Chennai Open",
 "city": "Chennai",
 "country": "India",
@@ -25187,7 +24917,7 @@
 "surface": "Hard",
 "start": "2026-11-02",
 "end": "2026-11-08",
-"prize": null,
+"prize": "$283,347",
 "grade": null,
 "draw": "32 singles",
 "cancelled": false,
@@ -25203,7 +24933,7 @@
 "surface": "Hard",
 "start": "2026-11-02",
 "end": "2026-11-08",
-"prize": null,
+"prize": "$283,347",
 "grade": null,
 "draw": "32 singles",
 "cancelled": false,
@@ -25212,37 +24942,67 @@
 },
 {
 "tour": "WTA",
-"name": "W100 Incheon",
+"name": "Incheon Open",
 "city": "Incheon",
 "country": "South Korea",
 "category": "ITF",
 "surface": "Hard",
 "start": "2026-11-02",
 "end": "2026-11-08",
-"prize": "$100,000",
+"prize": null,
 "grade": "W100",
 "draw": null,
 "cancelled": false,
 "played": false,
-"page": "itftennis.com",
-"link": "https://www.itftennis.com/en/tournament/w100-incheon/kor/2026/w-itf-kor-2026-007/"
+"page": "2026_ITF_Women%27s_World_Tennis_Tour_(October%E2%80%93December)"
+},
+{
+"tour": "WTA",
+"name": "Kyotec Open",
+"city": "Pétange",
+"country": "Luxembourg",
+"category": "ITF",
+"surface": "Hard",
+"start": "2026-11-02",
+"end": "2026-11-08",
+"prize": null,
+"grade": "W75",
+"draw": null,
+"cancelled": false,
+"played": false,
+"page": "2026_ITF_Women%27s_World_Tennis_Tour_(October%E2%80%93December)"
+},
+{
+"tour": "WTA",
+"name": "Reto Win Tennis Cali Open",
+"city": "Cali",
+"country": "Colombia",
+"category": "Challenger/125",
+"surface": "Clay",
+"start": "2026-11-02",
+"end": "2026-11-08",
+"prize": "$115,000",
+"grade": null,
+"draw": "32 singles",
+"cancelled": false,
+"played": false,
+"page": "2026_WTA_125_tournaments"
 },
 {
 "tour": "WTA",
 "name": "W15 Antalya",
 "city": "Antalya",
-"country": "Turkey",
+"country": "Türkiye",
 "category": "ITF",
 "surface": "Clay",
 "start": "2026-11-02",
 "end": "2026-11-08",
-"prize": "$15,000",
+"prize": null,
 "grade": "W15",
 "draw": null,
 "cancelled": false,
 "played": false,
-"page": "itftennis.com",
-"link": "https://www.itftennis.com/en/tournament/w15-antalya/tur/2026/w-itf-tur-2026-027/"
+"page": "2026_ITF_Women%27s_World_Tennis_Tour_(October%E2%80%93December)"
 },
 {
 "tour": "WTA",
@@ -25253,13 +25013,28 @@
 "surface": "Clay",
 "start": "2026-11-02",
 "end": "2026-11-08",
-"prize": "$15,000",
+"prize": null,
 "grade": "W15",
 "draw": null,
 "cancelled": false,
 "played": false,
-"page": "itftennis.com",
-"link": "https://www.itftennis.com/en/tournament/w15-hilton-head-island-sc/usa/2026/w-itf-usa-2026-059/"
+"page": "2026_ITF_Women%27s_World_Tennis_Tour_(October%E2%80%93December)"
+},
+{
+"tour": "WTA",
+"name": "W15 Ma'anshan",
+"city": "Ma'anshan",
+"country": "China",
+"category": "ITF",
+"surface": "Hard",
+"start": "2026-11-02",
+"end": "2026-11-08",
+"prize": null,
+"grade": "W15",
+"draw": null,
+"cancelled": false,
+"played": false,
+"page": "2026_ITF_Women%27s_World_Tennis_Tour_(October%E2%80%93December)"
 },
 {
 "tour": "WTA",
@@ -25287,13 +25062,12 @@
 "surface": "Hard",
 "start": "2026-11-02",
 "end": "2026-11-08",
-"prize": "$15,000",
+"prize": null,
 "grade": "W15",
 "draw": null,
 "cancelled": false,
 "played": false,
-"page": "itftennis.com",
-"link": "https://www.itftennis.com/en/tournament/w15-monastir/tun/2026/w-itf-tun-2026-040/"
+"page": "2026_ITF_Women%27s_World_Tennis_Tour_(October%E2%80%93December)"
 },
 {
 "tour": "WTA",
@@ -25304,13 +25078,12 @@
 "surface": "Clay",
 "start": "2026-11-02",
 "end": "2026-11-08",
-"prize": "$15,000",
+"prize": null,
 "grade": "W15",
 "draw": null,
 "cancelled": false,
 "played": false,
-"page": "itftennis.com",
-"link": "https://www.itftennis.com/en/tournament/w15-neuquen/arg/2026/w-itf-arg-2026-014/"
+"page": "2026_ITF_Women%27s_World_Tennis_Tour_(October%E2%80%93December)"
 },
 {
 "tour": "WTA",
@@ -25321,13 +25094,12 @@
 "surface": "Hard",
 "start": "2026-11-02",
 "end": "2026-11-08",
-"prize": "$15,000",
+"prize": null,
 "grade": "W15",
 "draw": null,
 "cancelled": false,
 "played": false,
-"page": "itftennis.com",
-"link": "https://www.itftennis.com/en/tournament/w15-sharm-elsheikh/egy/2026/w-itf-egy-2026-032/"
+"page": "2026_ITF_Women%27s_World_Tennis_Tour_(October%E2%80%93December)"
 },
 {
 "tour": "WTA",
@@ -25338,13 +25110,12 @@
 "surface": "Hard",
 "start": "2026-11-02",
 "end": "2026-11-08",
-"prize": "$15,000",
+"prize": null,
 "grade": "W15",
 "draw": null,
 "cancelled": false,
 "played": false,
-"page": "itftennis.com",
-"link": "https://www.itftennis.com/en/tournament/w15-szabolcsveresmart/hun/2026/w-itf-hun-2026-005/"
+"page": "2026_ITF_Women%27s_World_Tennis_Tour_(October%E2%80%93December)"
 },
 {
 "tour": "WTA",
@@ -25355,13 +25126,12 @@
 "surface": "Carpet",
 "start": "2026-11-02",
 "end": "2026-11-08",
-"prize": "$30,000",
+"prize": null,
 "grade": "W35",
 "draw": null,
 "cancelled": false,
 "played": false,
-"page": "itftennis.com",
-"link": "https://www.itftennis.com/en/tournament/w35-hamamatsu/jpn/2026/w-itf-jpn-2026-022/"
+"page": "2026_ITF_Women%27s_World_Tennis_Tour_(October%E2%80%93December)"
 },
 {
 "tour": "WTA",
@@ -25378,7 +25148,7 @@
 "cancelled": true,
 "played": false,
 "page": "itftennis.com",
-"link": "https://www.itftennis.com/en/tournament/w35-lagos/ngr/2026/w-itf-ngr-2026-001/"
+"link": "https://www.itftennis.com/en/tournament/w35-lagos-(cancelled)/ngr/2026/w-itf-ngr-2026-001/"
 },
 {
 "tour": "WTA",
@@ -25389,13 +25159,28 @@
 "surface": "Hard",
 "start": "2026-11-02",
 "end": "2026-11-08",
-"prize": "$30,000",
+"prize": null,
 "grade": "W35",
 "draw": null,
 "cancelled": false,
 "played": false,
-"page": "itftennis.com",
-"link": "https://www.itftennis.com/en/tournament/w35-liberec/cze/2026/w-itf-cze-2026-005/"
+"page": "2026_ITF_Women%27s_World_Tennis_Tour_(October%E2%80%93December)"
+},
+{
+"tour": "WTA",
+"name": "W35 Orlando",
+"city": "Orlando",
+"country": "United States",
+"category": "ITF",
+"surface": "Hard",
+"start": "2026-11-02",
+"end": "2026-11-08",
+"prize": null,
+"grade": "W35",
+"draw": null,
+"cancelled": false,
+"played": false,
+"page": "2026_ITF_Women%27s_World_Tennis_Tour_(October%E2%80%93December)"
 },
 {
 "tour": "WTA",
@@ -25406,13 +25191,12 @@
 "surface": "Clay",
 "start": "2026-11-02",
 "end": "2026-11-08",
-"prize": "$40,000",
+"prize": null,
 "grade": "W50",
 "draw": null,
 "cancelled": false,
 "played": false,
-"page": "itftennis.com",
-"link": "https://www.itftennis.com/en/tournament/w50-heraklion/gre/2026/w-itf-gre-2026-006/"
+"page": "2026_ITF_Women%27s_World_Tennis_Tour_(October%E2%80%93December)"
 },
 {
 "tour": "WTA",
@@ -25423,30 +25207,12 @@
 "surface": "Hard",
 "start": "2026-11-02",
 "end": "2026-11-08",
-"prize": "$40,000",
+"prize": null,
 "grade": "W50",
 "draw": null,
 "cancelled": false,
 "played": false,
-"page": "itftennis.com",
-"link": "https://www.itftennis.com/en/tournament/w50-huamantla/mex/2026/w-itf-mex-2026-010/"
-},
-{
-"tour": "WTA",
-"name": "W75 Petange",
-"city": "Petange",
-"country": "Luxembourg",
-"category": "ITF",
-"surface": "Hard",
-"start": "2026-11-02",
-"end": "2026-11-08",
-"prize": "$60,000",
-"grade": "W75",
-"draw": null,
-"cancelled": false,
-"played": false,
-"page": "itftennis.com",
-"link": "https://www.itftennis.com/en/tournament/w75-petange/lux/2026/w-itf-lux-2026-001/"
+"page": "2026_ITF_Women%27s_World_Tennis_Tour_(October%E2%80%93December)"
 },
 {
 "tour": "ATP",
@@ -25742,7 +25508,7 @@
 "category": "ITF",
 "surface": "Clay",
 "start": "2026-11-09",
-"end": "2026-11-16",
+"end": "2026-11-15",
 "prize": "$30,000",
 "grade": "M25",
 "draw": null,
@@ -25850,7 +25616,7 @@
 },
 {
 "tour": "WTA",
-"name": "Cundinamarca Open",
+"name": "DirecTV Open",
 "city": "Sopó",
 "country": "Colombia",
 "category": "Challenger/125",
@@ -26002,6 +25768,23 @@
 },
 {
 "tour": "WTA",
+"name": "W15 São Carlos",
+"city": "São Carlos",
+"country": "Brazil",
+"category": "ITF",
+"surface": "Clay",
+"start": "2026-11-09",
+"end": "2026-11-15",
+"prize": "$15,000",
+"grade": "W15",
+"draw": null,
+"cancelled": false,
+"played": false,
+"page": "itftennis.com",
+"link": "https://www.itftennis.com/en/tournament/w15-sao-carlos/bra/2026/w-itf-bra-2026-019/"
+},
+{
+"tour": "WTA",
 "name": "W35 Heraklion",
 "city": "Heraklion",
 "country": "Greece",
@@ -26042,7 +25825,7 @@
 "category": "ITF",
 "surface": "Clay",
 "start": "2026-11-09",
-"end": "2026-11-14",
+"end": "2026-11-15",
 "prize": "$40,000",
 "grade": "W50",
 "draw": null,
@@ -26110,7 +25893,7 @@
 "surface": "Hard",
 "start": "2026-11-16",
 "end": "2026-11-22",
-"prize": null,
+"prize": "$15,500,000",
 "grade": null,
 "draw": "8 singles",
 "cancelled": false,
@@ -26135,7 +25918,7 @@
 },
 {
 "tour": "ATP",
-"name": "Champaign–Urbana Challenger",
+"name": "Champaign Challenger",
 "city": "Champaign",
 "country": "United States",
 "category": "Challenger/125",
@@ -26377,7 +26160,7 @@
 "surface": "Clay",
 "start": "2026-11-16",
 "end": "2026-11-22",
-"prize": "$25,000",
+"prize": "$30,000",
 "grade": "M25",
 "draw": null,
 "cancelled": false,
@@ -26828,6 +26611,22 @@
 },
 {
 "tour": "ATP",
+"name": "Ankara Challenger",
+"city": "Ankara",
+"country": "Turkey",
+"category": "Challenger/125",
+"surface": "Hard",
+"start": "2026-11-23",
+"end": "2026-11-29",
+"prize": null,
+"grade": null,
+"draw": "32 singles",
+"cancelled": false,
+"played": false,
+"page": "2026_ATP_Challenger_Tour"
+},
+{
+"tour": "ATP",
 "name": "City of Playford Tennis International",
 "city": "Playford",
 "country": "Australia",
@@ -26867,7 +26666,7 @@
 "surface": "Hard",
 "start": "2026-11-23",
 "end": "2026-11-29",
-"prize": null,
+"prize": "$4,900,000",
 "grade": null,
 "draw": null,
 "cancelled": false,
@@ -27010,6 +26809,23 @@
 },
 {
 "tour": "ATP",
+"name": "M25 Bhopal",
+"city": "Bhopal",
+"country": "India",
+"category": "ITF",
+"surface": "Hard",
+"start": "2026-11-23",
+"end": "2026-11-29",
+"prize": "$30,000",
+"grade": "M25",
+"draw": null,
+"cancelled": false,
+"played": false,
+"page": "itftennis.com",
+"link": "https://www.itftennis.com/en/tournament/m25-bhopal/ind/2026/m-itf-ind-2026-008/"
+},
+{
+"tour": "ATP",
 "name": "M25 Hradec Kralove",
 "city": "Hradec Kralove",
 "country": "Czech Republic",
@@ -27030,6 +26846,22 @@
 "name": "Monastir Open II",
 "city": "Monastir",
 "country": "Tunisia",
+"category": "Challenger/125",
+"surface": "Hard",
+"start": "2026-11-23",
+"end": "2026-11-29",
+"prize": null,
+"grade": null,
+"draw": "32 singles",
+"cancelled": false,
+"played": false,
+"page": "2026_ATP_Challenger_Tour"
+},
+{
+"tour": "ATP",
+"name": "San Salvador Challenger",
+"city": "San Salvador",
+"country": "El Salvador",
 "category": "Challenger/125",
 "surface": "Hard",
 "start": "2026-11-23",
@@ -27076,11 +26908,11 @@
 },
 {
 "tour": "WTA",
-"name": "W15 Heraklion",
-"city": "Heraklion",
-"country": "Greece",
+"name": "W15 Kolkata",
+"city": "Kolkata",
+"country": "India",
 "category": "ITF",
-"surface": "Clay",
+"surface": "Hard",
 "start": "2026-11-23",
 "end": "2026-11-29",
 "prize": "$15,000",
@@ -27089,7 +26921,7 @@
 "cancelled": false,
 "played": false,
 "page": "itftennis.com",
-"link": "https://www.itftennis.com/en/tournament/w15-heraklion/gre/2026/w-itf-gre-2026-007/"
+"link": "https://www.itftennis.com/en/tournament/w15-kolkata/ind/2026/w-itf-ind-2026-014/"
 },
 {
 "tour": "WTA",
@@ -27144,13 +26976,30 @@
 },
 {
 "tour": "WTA",
+"name": "W35 Heraklion",
+"city": "Heraklion",
+"country": "Greece",
+"category": "ITF",
+"surface": "Clay",
+"start": "2026-11-23",
+"end": "2026-11-29",
+"prize": "$30,000",
+"grade": "W35",
+"draw": null,
+"cancelled": false,
+"played": false,
+"page": "itftennis.com",
+"link": "https://www.itftennis.com/en/tournament/w35-heraklion/gre/2026/w-itf-gre-2026-007/"
+},
+{
+"tour": "WTA",
 "name": "W50 Ortisei",
 "city": "Ortisei",
 "country": "Italy",
 "category": "ITF",
 "surface": "Hard",
 "start": "2026-11-23",
-"end": "2026-11-28",
+"end": "2026-11-29",
 "prize": "$40,000",
 "grade": "W50",
 "draw": null,
@@ -27293,6 +27142,57 @@
 },
 {
 "tour": "ATP",
+"name": "M15 Gwalior",
+"city": "Gwalior",
+"country": "India",
+"category": "ITF",
+"surface": "Hard",
+"start": "2026-11-30",
+"end": "2026-12-06",
+"prize": "$15,000",
+"grade": "M15",
+"draw": null,
+"cancelled": false,
+"played": false,
+"page": "itftennis.com",
+"link": "https://www.itftennis.com/en/tournament/m15-gwalior/ind/2026/m-itf-ind-2026-009/"
+},
+{
+"tour": "ATP",
+"name": "M15 Heraklion",
+"city": "Heraklion",
+"country": "Greece",
+"category": "ITF",
+"surface": "Hard",
+"start": "2026-11-30",
+"end": "2026-12-06",
+"prize": "$15,000",
+"grade": "M15",
+"draw": null,
+"cancelled": false,
+"played": false,
+"page": "itftennis.com",
+"link": "https://www.itftennis.com/en/tournament/m15-heraklion/gre/2026/m-itf-gre-2026-019/"
+},
+{
+"tour": "ATP",
+"name": "M15 Islamabad",
+"city": "Islamabad",
+"country": "Pakistan",
+"category": "ITF",
+"surface": "Hard",
+"start": "2026-11-30",
+"end": "2026-12-06",
+"prize": "$15,000",
+"grade": "M15",
+"draw": null,
+"cancelled": false,
+"played": false,
+"page": "itftennis.com",
+"link": "https://www.itftennis.com/en/tournament/m15-islamabad/pak/2026/m-itf-pak-2026-003/"
+},
+{
+"tour": "ATP",
 "name": "M15 Lima",
 "city": "Lima",
 "country": "Peru",
@@ -27409,6 +27309,23 @@
 "played": false,
 "page": "itftennis.com",
 "link": "https://www.itftennis.com/en/tournament/m15-tallahassee-fl/usa/2026/m-itf-usa-2026-052/"
+},
+{
+"tour": "ATP",
+"name": "M25 Barueri",
+"city": "Barueri",
+"country": "Brazil",
+"category": "ITF",
+"surface": "Hard",
+"start": "2026-11-30",
+"end": "2026-12-06",
+"prize": "$30,000",
+"grade": "M25",
+"draw": null,
+"cancelled": false,
+"played": false,
+"page": "itftennis.com",
+"link": "https://www.itftennis.com/en/tournament/m25-barueri/bra/2026/m-itf-bra-2026-016/"
 },
 {
 "tour": "ATP",
@@ -27544,6 +27461,23 @@
 },
 {
 "tour": "WTA",
+"name": "W15 Gurugram",
+"city": "Gurugram",
+"country": "India",
+"category": "ITF",
+"surface": "Hard",
+"start": "2026-11-30",
+"end": "2026-12-06",
+"prize": "$15,000",
+"grade": "W15",
+"draw": null,
+"cancelled": false,
+"played": false,
+"page": "itftennis.com",
+"link": "https://www.itftennis.com/en/tournament/w15-gurugram/ind/2026/w-itf-ind-2026-018/"
+},
+{
+"tour": "WTA",
 "name": "W15 Lima",
 "city": "Lima",
 "country": "Peru",
@@ -27646,6 +27580,23 @@
 },
 {
 "tour": "WTA",
+"name": "W50 Heraklion",
+"city": "Heraklion",
+"country": "Greece",
+"category": "ITF",
+"surface": "Clay",
+"start": "2026-11-30",
+"end": "2026-12-06",
+"prize": "$40,000",
+"grade": "W50",
+"draw": null,
+"cancelled": false,
+"played": false,
+"page": "itftennis.com",
+"link": "https://www.itftennis.com/en/tournament/w50-heraklion/gre/2026/w-itf-gre-2026-012/"
+},
+{
+"tour": "WTA",
 "name": "W50 Punta Cana",
 "city": "Punta Cana",
 "country": "Dominican Republic",
@@ -27669,7 +27620,7 @@
 "category": "ITF",
 "surface": "Hard",
 "start": "2026-11-30",
-"end": "2026-12-05",
+"end": "2026-12-06",
 "prize": "$40,000",
 "grade": "W50",
 "draw": null,
@@ -27748,6 +27699,40 @@
 },
 {
 "tour": "ATP",
+"name": "M15 San Diego",
+"city": "San Diego",
+"country": "United States",
+"category": "ITF",
+"surface": "Hard",
+"start": "2026-12-07",
+"end": "2026-12-13",
+"prize": "$15,000",
+"grade": "M15",
+"draw": null,
+"cancelled": false,
+"played": false,
+"page": "itftennis.com",
+"link": "https://www.itftennis.com/en/tournament/m15-san-diego/usa/2026/m-itf-usa-2026-055/"
+},
+{
+"tour": "ATP",
+"name": "M15 Santiago",
+"city": "Santiago",
+"country": "Chile",
+"category": "ITF",
+"surface": "Clay",
+"start": "2026-12-07",
+"end": "2026-12-13",
+"prize": "$15,000",
+"grade": "M15",
+"draw": null,
+"cancelled": false,
+"played": false,
+"page": "itftennis.com",
+"link": "https://www.itftennis.com/en/tournament/m15-santiago/chi/2026/m-itf-chi-2026-007/"
+},
+{
+"tour": "ATP",
 "name": "M15 Sharm El Sheikh",
 "city": "Sharm El Sheikh",
 "country": "Egypt",
@@ -27762,6 +27747,23 @@
 "played": false,
 "page": "itftennis.com",
 "link": "https://www.itftennis.com/en/tournament/m15-sharm-elsheikh/egy/2026/m-itf-egy-2026-036/"
+},
+{
+"tour": "ATP",
+"name": "M25 Islamabad",
+"city": "Islamabad",
+"country": "Pakistan",
+"category": "ITF",
+"surface": "Hard",
+"start": "2026-12-07",
+"end": "2026-12-13",
+"prize": "$25,000",
+"grade": "M25",
+"draw": null,
+"cancelled": false,
+"played": false,
+"page": "itftennis.com",
+"link": "https://www.itftennis.com/en/tournament/m25-islamabad/pak/2026/m-itf-pak-2026-004/"
 },
 {
 "tour": "ATP",
@@ -27867,6 +27869,23 @@
 },
 {
 "tour": "WTA",
+"name": "W15 Mogi das Cruzes",
+"city": "Mogi das Cruzes",
+"country": "Brazil",
+"category": "ITF",
+"surface": "Clay",
+"start": "2026-12-07",
+"end": "2026-12-13",
+"prize": "$15,000",
+"grade": "W15",
+"draw": null,
+"cancelled": false,
+"played": false,
+"page": "itftennis.com",
+"link": "https://www.itftennis.com/en/tournament/w15-mogi-das-cruzes/bra/2026/w-itf-bra-2026-017/"
+},
+{
+"tour": "WTA",
 "name": "W15 Monastir",
 "city": "Monastir",
 "country": "Tunisia",
@@ -27884,23 +27903,6 @@
 },
 {
 "tour": "WTA",
-"name": "W35 Daytona Beach",
-"city": "Daytona Beach",
-"country": "United States",
-"category": "ITF",
-"surface": "Clay",
-"start": "2026-12-07",
-"end": "2026-12-13",
-"prize": "$30,000",
-"grade": "W35",
-"draw": null,
-"cancelled": false,
-"played": false,
-"page": "itftennis.com",
-"link": "https://www.itftennis.com/en/tournament/w35-daytona-beach-fl/usa/2026/w-itf-usa-2026-065/"
-},
-{
-"tour": "WTA",
 "name": "W35 Sharm El Sheikh",
 "city": "Sharm El Sheikh",
 "country": "Egypt",
@@ -27908,7 +27910,7 @@
 "surface": "Hard",
 "start": "2026-12-07",
 "end": "2026-12-13",
-"prize": "$30,000",
+"prize": "$25,000",
 "grade": "W35",
 "draw": null,
 "cancelled": false,
@@ -27932,6 +27934,23 @@
 "played": false,
 "page": "itftennis.com",
 "link": "https://www.itftennis.com/en/tournament/w35-singapore/sgp/2026/w-itf-sgp-2026-005/"
+},
+{
+"tour": "WTA",
+"name": "W35 Weston",
+"city": "Weston",
+"country": "United States",
+"category": "ITF",
+"surface": "Clay",
+"start": "2026-12-07",
+"end": "2026-12-13",
+"prize": "$30,000",
+"grade": "W35",
+"draw": null,
+"cancelled": false,
+"played": false,
+"page": "itftennis.com",
+"link": "https://www.itftennis.com/en/tournament/w35-weston-fl/usa/2026/w-itf-usa-2026-065/"
 },
 {
 "tour": "WTA",
@@ -27983,6 +28002,23 @@
 "played": false,
 "page": "itftennis.com",
 "link": "https://www.itftennis.com/en/tournament/m15-monastir/tun/2026/m-itf-tun-2026-052/"
+},
+{
+"tour": "ATP",
+"name": "M15 Santiago",
+"city": "Santiago",
+"country": "Chile",
+"category": "ITF",
+"surface": "Clay",
+"start": "2026-12-14",
+"end": "2026-12-20",
+"prize": "$15,000",
+"grade": "M15",
+"draw": null,
+"cancelled": false,
+"played": false,
+"page": "itftennis.com",
+"link": "https://www.itftennis.com/en/tournament/m15-santiago/chi/2026/m-itf-chi-2026-008/"
 },
 {
 "tour": "ATP",
@@ -28061,7 +28097,7 @@
 "surface": "Hard",
 "start": "2026-12-14",
 "end": "2026-12-20",
-"prize": "$25,000",
+"prize": "$30,000",
 "grade": "M25",
 "draw": null,
 "cancelled": false,
@@ -28102,6 +28138,23 @@
 "played": false,
 "page": "itftennis.com",
 "link": "https://www.itftennis.com/en/tournament/w15-hua-hin/tha/2026/w-itf-tha-2026-013/"
+},
+{
+"tour": "WTA",
+"name": "W15 Mogi das Cruzes",
+"city": "Mogi das Cruzes",
+"country": "Brazil",
+"category": "ITF",
+"surface": "Clay",
+"start": "2026-12-14",
+"end": "2026-12-20",
+"prize": "$15,000",
+"grade": "W15",
+"draw": null,
+"cancelled": false,
+"played": false,
+"page": "itftennis.com",
+"link": "https://www.itftennis.com/en/tournament/w15-mogi-das-cruzes/bra/2026/w-itf-bra-2026-018/"
 },
 {
 "tour": "WTA",

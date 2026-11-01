@@ -4238,5 +4238,65 @@
   "lat": 43.7341,
   "lon": 15.8945,
   "matched": "Grad Šibenik, Šibensko-kninska županija, Hrvatska"
+ },
+ "Antalya, Türkiye": {
+  "lat": 36.8866,
+  "lon": 30.703,
+  "matched": "Antalya, Muratpaşa, Antalya, Akdeniz Bölgesi, 07050, Türkiye"
+ },
+ "Bhopal, India": {
+  "lat": 23.2585,
+  "lon": 77.402,
+  "matched": "Bhopal, Huzur Tahsil, Bhopal, Madhya Pradesh, 462001, India"
+ },
+ "Campina Grande, Brazil": {
+  "lat": -7.2247,
+  "lon": -35.8771,
+  "matched": "Campina Grande, Paraíba, Região Nordeste, Brasil"
+ },
+ "Gwalior, India": {
+  "lat": 26.2037,
+  "lon": 78.1574,
+  "matched": "Gwalior, Gird Tahsil, Gwalior, Madhya Pradesh, 474001, India"
+ },
+ "Istanbul, Türkiye": {
+  "lat": 41.0064,
+  "lon": 28.9759,
+  "matched": "İstanbul, Fatih, İstanbul, Marmara Bölgesi, 34122, Türkiye"
+ },
+ "Mazatlán, Mexico": {
+  "lat": 23.2036,
+  "lon": -106.4208,
+  "matched": "Mazatlán, Sinaloa, 82000, México"
+ },
+ "Mogi das Cruzes, Brazil": {
+  "lat": -23.5234,
+  "lon": -46.1927,
+  "matched": "Mogi das Cruzes, São Paulo, Região Sudeste, Brasil"
+ },
+ "Offenbach am Main, Germany": {
+  "lat": 50.1055,
+  "lon": 8.7611,
+  "matched": "Offenbach am Main, Hessen, Deutschland"
+ },
+ "Pétange, Luxembourg": {
+  "lat": 49.5505,
+  "lon": 5.8572,
+  "matched": "Pétange, Canton Esch-sur-Alzette, Lëtzebuerg"
+ },
+ "San Salvador, El Salvador": {
+  "lat": 13.6976,
+  "lon": -89.1912,
+  "matched": "San Salvador, San Salvador Centro, San Salvador, El Salvador"
+ },
+ "São Carlos, Brazil": {
+  "lat": -21.8788,
+  "lon": -47.8568,
+  "matched": "São Carlos, São Paulo, Região Sudeste, Brasil"
+ },
+ "Sëlva Gardena, Italy": {
+  "lat": 46.5552,
+  "lon": 11.7601,
+  "matched": "Sëlva - Wolkenstein - Selva di Val Gardena, Salten-Schlern - Salto-Sciliar, Bolzano - Bozen, Trentin"
  }
 }
