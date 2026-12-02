@@ -4298,5 +4298,15 @@
   "lat": 46.5552,
   "lon": 11.7601,
   "matched": "Sëlva - Wolkenstein - Selva di Val Gardena, Salten-Schlern - Salto-Sciliar, Bolzano - Bozen, Trentin"
+ },
+ "Hradec Králové, Czech Republic": {
+  "lat": 50.2092,
+  "lon": 15.8328,
+  "matched": "Hradec Králové, okres Hradec Králové, Královéhradecký kraj, Česko"
+ },
+ "Roldán, Argentina": {
+  "lat": -32.9001,
+  "lon": -60.9066,
+  "matched": "Roldán, Municipio de Roldán, Gran Rosario, Departamento San Lorenzo, Santa Fe, S2134, Argentina"
  }
 }
