@@ -39,16 +39,19 @@
 
   // Combined events (Indian Wells, the Slams, Adelaide 250/500…) come once from
   // each tour's page. Show them once: same name and country, same or nested
-  // city ("New York" / "New York City"), dates overlapping or back to back.
+  // city ("New York" / "New York City") or one next to it (one page says Mason, the
+  // other Cincinnati), dates overlapping or back to back.
   const events = [];
   const groups = new Map();
   const near = (a, b) => Math.abs(local(a) - local(b)) <= 2 * 864e5;
-  const sameCity = (a, b) => fold(a) === fold(b) || fold(a).startsWith(fold(b)) || fold(b).startsWith(fold(a));
+  const km = (a, b) => !a || !b || a.lat == null || b.lat == null ? Infinity
+    : Math.hypot(a.lat - b.lat, (a.lon - b.lon) * Math.cos(a.lat * Math.PI / 180)) * 111;
+  const sameCity = (a, b) => fold(a.city) === fold(b.city) || fold(a.city).startsWith(fold(b.city)) || fold(b.city).startsWith(fold(a.city)) || km(cities[key(a)], cities[key(b)]) < 60;
   for (const e of data.tournaments.filter(e => !e.cancelled)) {
     const k = `${fold(e.name)}|${fold(e.country)}`;
     if (!groups.has(k)) groups.set(k, []);
     const g = groups.get(k);
-    const m = g.find(x => sameCity(x.city, e.city) && (x.start <= e.end || near(x.start, e.end)) && (e.start <= x.end || near(e.start, x.end)) && !x.tours.includes(e.tour));
+    const m = g.find(x => sameCity(x, e) && (x.start <= e.end || near(x.start, e.end)) && (e.start <= x.end || near(e.start, x.end)) && !x.tours.includes(e.tour));
     const part = { tour: e.tour, category: e.category, grade: e.grade, prize: e.prize };
     if (m) {
       m.tours.push(e.tour); m.parts.push(part);
@@ -70,10 +73,18 @@
   const whoOf = tours => tours.length === 2 ? "both" : tours[0] === "ATP" ? "men" : "women";
   const who = r => ({ both: "men & women", men: "men", women: "women" })[whoOf(r.tours)];
   const tag = r => `${who(r)}, ${level(r)}, ${r.surface || "surface TBC"}`;
+  // The file holds last season, this one, and next once its calendars are out. The date
+  // pickers run over all of them; a "season" is one of them.
   const seasonFrom = events[0].start, seasonTo = events.reduce((m, e) => e.end > m ? e.end : m, "");
+  const SEASONS = new Map();    // year -> { from, to }
+  for (const e of events) {
+    const s = SEASONS.get(e.season);
+    if (!s) SEASONS.set(e.season, { from: e.start, to: e.end });
+    else { if (e.start < s.from) s.from = e.start; if (e.end > s.to) s.to = e.end; }
+  }
 
   // ---- Dates -------------------------------------------------------------------------
-  // Both pickers are bounded to the season and to each other ("to" cannot precede "from");
+  // Both pickers are bounded to the seasons on file and to each other ("to" cannot precede "from");
   // fixing one side moves the other rather than leaving an empty range. Empty means unbounded.
   const today = new Date(); today.setHours(0, 0, 0, 0);
   const p = new URLSearchParams(location.search);
@@ -97,13 +108,15 @@
   };
   $("earlier").addEventListener("click", () => shift(-1));
   $("later").addEventListener("click", () => shift(1));
+  if (SEASONS.size > 1) $("presets").querySelector('[data-preset="season"]').outerHTML =
+    [...SEASONS.keys()].sort().map(y => `<a href="#" data-preset="${y}">${y} season</a>`).join(" ");
   $("presets").addEventListener("click", ev => {
     const a = ev.target.closest("a[data-preset]"); if (!a) return;
     ev.preventDefault();
     const mon = monday(day(today));
     if (a.dataset.preset === "week") setDates(mon, plus(mon, 6));
     else if (a.dataset.preset === "eight") setDates(day(today), plus(day(today), 56));
-    else setDates(seasonFrom, seasonTo);
+    else { const s = SEASONS.get(Number(a.dataset.preset)); setDates(s ? s.from : seasonFrom, s ? s.to : seasonTo); }
   });
   linkDates();
 
@@ -121,15 +134,23 @@
     setDates(upcoming ? day(today) : seasonFrom, upcoming ? plus(day(today), 56) : seasonTo);
   });
 
-  // The pyramid, from the data.
-  const n = c => events.filter(e => e.cats.includes(c)).length;
-  const parts = events.flatMap(e => e.parts);
-  const grades = [...new Set(parts.filter(p => p.grade).map(p => p.grade))].sort((a, b) => a[0].localeCompare(b[0]) || parseInt(a.slice(1)) - parseInt(b.slice(1)));
-  const rung = c => `
-    <li><a href="#" data-cat="${esc(c)}">${esc(LABEL[c] || c)}</a> <span class="tag">${n(c)}</span>: ${esc(ABOUT[c])}${c === "ITF" ? ` (${grades.map(g => `${g} ${parts.filter(p => p.grade === g).length}`).join(", ")})` : ""}.</li>`;
-  $("pyramid").innerHTML = LADDER.filter(n).map(rung).join("");
-  $("beside").innerHTML = BESIDE.filter(n).map(rung).join("");
-  $("beside-note").hidden = !BESIDE.some(n);
+  // The pyramid, from the data: how many of each level there are in one season, the one the
+  // range starts in (a week belongs to the year most of it is in).
+  let counted = null;
+  function pyramid() {
+    const y = local(plus($("from").value || day(today), 3)).getFullYear();
+    const season = SEASONS.has(y) ? y : Math.max(...SEASONS.keys());
+    if (season === counted) return;
+    counted = season;
+    const of = events.filter(e => e.season === season), parts = of.flatMap(e => e.parts);
+    const n = c => of.filter(e => e.cats.includes(c)).length;
+    const grades = [...new Set(parts.filter(p => p.grade).map(p => p.grade))].sort((a, b) => a[0].localeCompare(b[0]) || parseInt(a.slice(1)) - parseInt(b.slice(1)));
+    const rung = c => `
+    <li><a href="#" data-cat="${esc(c)}">${esc(LABEL[c] || c)}</a> <span class="tag">${n(c)}${SEASONS.size > 1 ? ` in ${season}` : ""}</span>: ${esc(ABOUT[c])}${c === "ITF" ? ` (${grades.map(g => `${g} ${parts.filter(p => p.grade === g).length}`).join(", ")})` : ""}.</li>`;
+    $("pyramid").innerHTML = LADDER.filter(n).map(rung).join("");
+    $("beside").innerHTML = BESIDE.filter(n).map(rung).join("");
+    $("beside-note").hidden = !BESIDE.some(n);
+  }
   for (const el of [$("pyramid"), $("beside")]) el.addEventListener("click", ev => {
     const a = ev.target.closest("a[data-cat]"); if (!a) return;
     ev.preventDefault(); $("cat").value = a.dataset.cat; render();
@@ -187,6 +208,7 @@
 
   function render() {
     const shown = selected();
+    pyramid();
     const u = new URL(location.href);
     for (const k of ["from", "to"]) $(k).value ? u.searchParams.set(k, $(k).value) : u.searchParams.set(k, "");
     for (const k of ["cat", "surface", "q"]) $(k).value.trim() ? u.searchParams.set(k, $(k).value.trim()) : u.searchParams.delete(k);
@@ -214,8 +236,9 @@
 
     const byWeek = new Map();
     for (const e of shown) { const w = monday(e.start); if (!byWeek.has(w)) byWeek.set(w, []); byWeek.get(w).push(e); }
+    const oneYear = new Set([...byWeek.keys()].map(w => w.slice(0, 4))).size < 2;
     $("list").innerHTML = shown.length ? [...byWeek.keys()].sort().map(w => `
-      <h2>Week of ${fmtDay(w)}</h2>
+      <h2>Week of ${fmtDay(w)}${oneYear ? "" : " " + w.slice(0, 4)}</h2>
       <table>${byWeek.get(w).sort((a, b) => CATS.indexOf(top(a)) - CATS.indexOf(top(b)) || a.name.localeCompare(b.name)).map(e => `
         <tr><td class="when">${fmt(e.start)}–${fmt(e.end)}</td>
             <td>${e.link ? `<a href="${esc(e.link)}" rel="noopener">${esc(e.name)}</a>` : esc(e.name)} <span class="tag">${esc(tag(e))}${prize(e) ? ", " + esc(prize(e)) : ""}${e.venue ? ", " + esc(e.venue) : ""}</span></td>
@@ -223,7 +246,7 @@
       </table>`).join("") : '<p class="none">No tournaments match. Widen the dates or clear a filter.</p>';
     const from = $("from").value, to = $("to").value;
     const fy = s => local(s).toLocaleDateString("en-GB", { day: "numeric", month: "short", year: "numeric" });
-    const range = from && to ? `, ${from.slice(0, 4) === to.slice(0, 4) ? `${fmt(from)} to ${fmt(to)}` : `${fy(from)} to ${fy(to)}`}` : from ? `, from ${fy(from)}` : to ? `, to ${fy(to)}` : ", whole season";
+    const range = from && to ? `, ${from.slice(0, 4) === to.slice(0, 4) ? `${fmt(from)} to ${fmt(to)}` : `${fy(from)} to ${fy(to)}`}` : from ? `, from ${fy(from)}` : to ? `, to ${fy(to)}` : SEASONS.size > 1 ? ", all dates" : ", whole season";
     $("count").textContent = `${shown.length} tournament${shown.length === 1 ? "" : "s"} in ${byCity.size} cit${byCity.size === 1 ? "y" : "ies"}${range}${unplaced ? ` (${unplaced} not yet on the map)` : ""}.`;
   }
 

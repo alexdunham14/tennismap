@@ -1,35 +1,32 @@
 #!/usr/bin/env bash
-# Rebuild tournaments.json for a season and geocode any new cities.
-#   ./refresh [year]
+# Rebuild tournaments.json and geocode any new cities.
+#   ./refresh            this season, and next once its calendars are out; in January
+#                        last season too, for the results of its last weeks
+#   ./refresh 2026       one season, the others kept as they are on file
+# Exits 1 at the end, with everything else written, if itftennis.com could not be read.
 set -euo pipefail
 cd "$(dirname "$0")"
-year="${1:-$(date +%Y)}"
+this=$(date +%Y)
+if [ $# -gt 0 ]; then years=("$@"); else
+  years=("$this" "$((this + 1))")
+  if [ "$(date +%m)" = 01 ]; then years=("$((this - 1))" "${years[@]}"); fi
+fi
 mkdir -p seed/out
-./seed/wikipedia.py "$year" > seed/out/tour.json
-./seed/cups.py "$year" > seed/out/cups.json
-# Upcoming ITF events from itftennis.com (needs a Chrome; exit 3 means none found, carry on without).
-if ./seed/itf.py > seed/out/itf.json.tmp; then mv seed/out/itf.json.tmp seed/out/itf.json; else rm -f seed/out/itf.json.tmp; fi
-python3 - <<'PY'
-import json, os, unicodedata
-tour = json.load(open("seed/out/tour.json")); cups = json.load(open("seed/out/cups.json"))
-events = tour["tournaments"] + cups["tournaments"]
-# Wikipedia's ITF pages only cover played weeks; add the weeks ahead from itftennis.com, Wikipedia winning where both have a row.
-if os.path.exists("seed/out/itf.json"):
-    # same tour, week, grade, and the first letters of the city: the two sites spell cities differently (Sharm El Sheikh / Sharm ElSheikh)
-    key = lambda e: (e["tour"], e["start"], e["grade"], unicodedata.normalize("NFD", e["city"]).encode("ascii", "ignore").decode().lower().replace(" ", "")[:5])
-    have = {key(e) for e in events if e["category"] == "ITF"}
-    added = [e for e in json.load(open("seed/out/itf.json"))["tournaments"] if key(e) not in have]
-    events += added
-    print(f"{len(added)} upcoming ITF events added from itftennis.com")
-# Verified cancellations found by the sweep (scripts/suspects.py + a human or agent check).
-overrides = {(c["name"], c["start"]): c for c in json.load(open("cancellations.json"))}
-for e in events:
-    c = overrides.get((e["name"], e["start"]))
-    if c and c.get("status") in ("cancelled", "postponed"):
-        e["cancelled"] = True
-        e["cancellation_source"] = c.get("source")
-events.sort(key=lambda e: (e["start"], e["tour"], e["name"]))
-json.dump({"season": tour["season"], "generated": tour["generated"], "tournaments": events}, open("tournaments.json", "w"), ensure_ascii=False, indent=0)
-print(f"{len(events)} events written to tournaments.json")
-PY
+got=()
+for year in "${years[@]}"; do
+  code=0
+  ./seed/wikipedia.py "$year" > "seed/out/tour-$year.json" || code=$?
+  # 3: the season has no pages yet, which is only to be expected of the next one.
+  if [ "$code" = 3 ] && [ "$year" -gt "$this" ]; then continue; fi
+  if [ "$code" != 0 ]; then exit "$code"; fi
+  ./seed/cups.py "$year" > "seed/out/cups-$year.json"
+  got+=("$year")
+done
+# The weeks ahead, from itftennis.com (needs a Chrome).
+itf=0
+rm -f seed/out/itf.json
+./seed/itf.py > seed/out/itf.json.tmp && mv seed/out/itf.json.tmp seed/out/itf.json || itf=$?
+rm -f seed/out/itf.json.tmp
+./scripts/merge.py "${got[@]}"
 ./scripts/geocode.py
+if [ "$itf" != 0 ]; then echo "itftennis.com could not be read (exit $itf); its events are last time's" >&2; exit 1; fi

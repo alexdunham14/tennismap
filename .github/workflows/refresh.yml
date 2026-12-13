@@ -11,9 +11,12 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       # google-chrome is preinstalled on ubuntu-latest; seed/itf.py needs it for
-      # the ITF lookahead and exits 3 (refresh carries on) if it is missing.
+      # the ITF lookahead. Without it, or if itftennis.com cannot be read, refresh
+      # writes the rest and exits 1: commit that, then fail the run so it is seen.
       - name: Rebuild the calendar from Wikipedia and itftennis.com, geocode new cities
+        id: refresh
         run: ./refresh
+        continue-on-error: true
       - name: Commit if changed
         run: |
           git config user.name "tennismap bot"
@@ -21,3 +24,6 @@ jobs:
           git add tournaments.json cities.json
           git diff --cached --quiet || git commit -m "Refresh calendar $(date -u +%F)"
           git push
+      - name: Fail the run if the refresh did
+        if: steps.refresh.outcome == 'failure'
+        run: exit 1

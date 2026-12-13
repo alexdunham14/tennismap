@@ -4,6 +4,7 @@ Nominatim (OpenStreetMap), one request per second. Never overwrites a city that 
 has coordinates, so hand fixes in cities.json stick. Saves after every city."""
 import json
 import os
+import re
 import sys
 import time
 import urllib.parse
@@ -26,14 +27,23 @@ def main():
     events = json.load(open("tournaments.json"))["tournaments"]
     cities = json.load(open("cities.json")) if os.path.exists("cities.json") else {}
     keys = sorted({f"{e['city']}, {e['country']}" for e in events})
+    # The state or province, where the source gives one (itftennis.com's "Henderson, NV").
+    regions = {f"{e['city']}, {e['country']}": e["region"] for e in events if e.get("region")}
     for k in keys:
         c = cities.setdefault(k, {})
         if c.get("lat") is not None:
             continue
         city, _, country = k.partition(", ")
         city = ALIASES.get(city, city).split("/")[0].strip()   # "Perth/Sydney" -> Perth
+        queries = [f"{city}, {country}", city]
+        if k in regions:
+            queries.insert(0, f"{city}, {regions[k]}, {country}")
+        # "Petit-Bourg (Guadeloupe - Carribean Islands)": the island finds it, France does not.
+        paren = re.fullmatch(r"(.+?)\s*\(([^)]+)\)", city)
+        if paren:
+            queries = [f"{paren.group(1)}, {paren.group(2).split(' - ')[0]}", paren.group(1)]
         hit = None
-        for q in (f"{city}, {country}", city):
+        for q in queries:
             try:
                 hit = nominatim(q)
             except Exception as ex:  # noqa: BLE001

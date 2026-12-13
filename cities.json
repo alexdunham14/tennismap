@@ -454,11 +454,6 @@
   "lon": -72.5019,
   "matched": "Drummondville, Drummond, Centre-du-Québec, Québec, Canada"
  },
- "Dubai, UAE": {
-  "lat": 25.0743,
-  "lon": 55.1886,
-  "matched": "دبي, الإمارات العربية المتحدة"
- },
  "Dubai, United Arab Emirates": {
   "lat": 25.0743,
   "lon": 55.1886,
@@ -845,9 +840,9 @@
   "matched": "Marrakech ⵎⵕⵕⴰⴽⵯⵛ مراكش, Pachalik de Marrakech, Préfecture de Marrakech عمالة مراكش, Marrakech-Safi "
  },
  "Mason, United States": {
-  "lat": 30.705,
-  "lon": -99.2233,
-  "matched": "Mason County, Texas, United States"
+  "lat": 39.3601,
+  "lon": -84.3099,
+  "matched": "Mason, Warren County, Ohio, United States"
  },
  "Matsuyama, Japan": {
   "lat": 33.8395,
@@ -900,9 +895,9 @@
   "matched": "Miami, Miami-Dade County, Florida, United States"
  },
  "Midland, United States": {
-  "lat": 31.8369,
-  "lon": -102.0104,
-  "matched": "Midland County, Texas, United States"
+  "lat": 43.6156,
+  "lon": -84.2472,
+  "matched": "Midland, Midland County, Michigan, United States"
  },
  "Milan, Italy": {
   "lat": 45.4642,
@@ -1569,11 +1564,6 @@
   "lon": -77.0364,
   "matched": "Washington, District of Columbia, United States"
  },
- "Washington, D.C., United States": {
-  "lat": 38.8951,
-  "lon": -77.0364,
-  "matched": "Washington, District of Columbia, United States"
- },
  "Winnipeg, Canada": {
   "lat": 49.8955,
   "lon": -97.1385,
@@ -1698,11 +1688,6 @@
   "lat": 24.8377,
   "lon": 102.4027,
   "matched": "安宁市, 昆明市, 云南省, 650300, 中国"
- },
- "Antalya, Turkiye": {
-  "lat": 36.8866,
-  "lon": 30.703,
-  "matched": "Antalya, Muratpaşa, Antalya, Akdeniz Bölgesi, 07050, Türkiye"
  },
  "Arad, Romania": {
   "lat": 46.1754,
@@ -1930,9 +1915,9 @@
   "matched": "Castelo Branco, Portugal"
  },
  "Cayenne (French Guiana), France": {
-  "lat": 4.7298,
-  "lon": -52.3281,
-  "matched": "Air France, Dacca, Roura, Cayenne, Guyane, France"
+  "lat": 4.9372,
+  "lon": -52.3259,
+  "matched": "Cayenne, Guyane, Guyane française, 97300, France"
  },
  "Ceuta, Spain": {
   "lat": 35.8884,
@@ -2100,9 +2085,9 @@
   "matched": "Fiano Romano, Roma Capitale, Lazio, 00065, Italia"
  },
  "Florence, United States": {
-  "lat": 34.7998,
-  "lon": -87.6773,
-  "matched": "Florence, Lauderdale County, Alabama, United States"
+  "lat": 34.1984,
+  "lon": -79.7672,
+  "matched": "Florence, Florence County, South Carolina, United States"
  },
  "Focșani, Romania": {
   "lat": 45.6973,
@@ -2344,11 +2329,6 @@
   "lon": 9.4978,
   "matched": "Kassel, Hessen, Deutschland"
  },
- "Kayseri, Turkiye": {
-  "lat": 38.7219,
-  "lon": 35.4873,
-  "matched": "Kayseri, Melikgazi, Kayseri, İç Anadolu Bölgesi, 38010, Türkiye"
- },
  "Kiseljak, Bosnia and Herzegovina": {
   "lat": 43.9432,
   "lon": 18.0775,
@@ -2435,9 +2415,9 @@
   "matched": "La Plata, Partido de La Plata, Buenos Aires, Argentina"
  },
  "Lakewood, United States": {
-  "lat": 39.7086,
-  "lon": -105.0847,
-  "matched": "Lakewood, Jefferson County, Colorado, United States"
+  "lat": 33.8503,
+  "lon": -118.1172,
+  "matched": "Lakewood, Los Angeles County, California, United States"
  },
  "Lambermont, Belgium": {
   "lat": 50.8429,
@@ -2924,11 +2904,6 @@
   "lon": 14.1219,
   "matched": "Pozzuoli, Napoli, Campania, 80078, Italia"
  },
- "Prague, Czechia": {
-  "lat": 50.0875,
-  "lon": 14.4213,
-  "matched": "Praha, Česko"
- },
  "Pretoria, South Africa": {
   "lat": -25.7459,
   "lon": 28.1879,
@@ -3165,9 +3140,9 @@
   "matched": "Stuttgart-Vaihingen, Filderhofstraße, Vaihingen-Mitte, Vaihingen, Stuttgart, Baden-Württemberg, 7056"
  },
  "Sumter, United States": {
-  "lat": 28.669,
-  "lon": -82.0764,
-  "matched": "Sumter County, Florida, United States"
+  "lat": 33.9204,
+  "lon": -80.3415,
+  "matched": "Sumter, Sumter County, South Carolina, United States"
  },
  "Sunrise, United States": {
   "lat": 26.1667,
@@ -3479,11 +3454,6 @@
   "lon": 9.1605,
   "matched": "Überlingen, VVG der Stadt Überlingen, Bodenseekreis, Baden-Württemberg, Deutschland"
  },
- "Česká Lípa, Czechia": {
-  "lat": 50.6865,
-  "lon": 14.5373,
-  "matched": "Česká Lípa, okres Česká Lípa, Liberecký kraj, Česko"
- },
  "Łódź, Poland": {
   "lat": 51.7687,
   "lon": 19.457,
@@ -3550,9 +3520,9 @@
   "matched": "Lagos Island, Lagos, 100242, Nigeria"
  },
  "Larnaca (Cyprus), Georgia": {
-  "lat": 34.7967,
-  "lon": 33.3464,
-  "matched": "Georgia, Agias Paraskevis, Χοιροκοιτία, Choirokoitia, Σύμπλεγμα Κοινοτήτων Βασιλικού-Πεντάσχοινου, Ε"
+  "lat": 34.9236,
+  "lon": 33.6236,
+  "matched": "Δήμος Λάρνακας, Επαρχία Λάρνακας, Κύπρος, Κύπρος - Kıbrıs"
  },
  "Le Portel, France": {
   "lat": 50.7075,
@@ -4105,9 +4075,9 @@
   "matched": "თელავი, თელავის მუნიციპალიტეტი, კახეთი, საქართველო"
  },
  "Templeton, United States": {
-  "lat": 41.9185,
-  "lon": -94.943,
-  "matched": "Templeton, Eden Township, Carroll County, Iowa, United States"
+  "lat": 35.5605,
+  "lon": -120.7008,
+  "matched": "Templeton, San Luis Obispo County, California, 93465, United States"
  },
  "Täby, Sweden": {
   "lat": 59.467,
@@ -4239,11 +4209,6 @@
   "lon": 15.8945,
   "matched": "Grad Šibenik, Šibensko-kninska županija, Hrvatska"
  },
- "Antalya, Türkiye": {
-  "lat": 36.8866,
-  "lon": 30.703,
-  "matched": "Antalya, Muratpaşa, Antalya, Akdeniz Bölgesi, 07050, Türkiye"
- },
  "Bhopal, India": {
   "lat": 23.2585,
   "lon": 77.402,
@@ -4258,11 +4223,6 @@
   "lat": 26.2037,
   "lon": 78.1574,
   "matched": "Gwalior, Gird Tahsil, Gwalior, Madhya Pradesh, 474001, India"
- },
- "Istanbul, Türkiye": {
-  "lat": 41.0064,
-  "lon": 28.9759,
-  "matched": "İstanbul, Fatih, İstanbul, Marmara Bölgesi, 34122, Türkiye"
  },
  "Mazatlán, Mexico": {
   "lat": 23.2036,
@@ -4308,5 +4268,200 @@
   "lat": -32.9001,
   "lon": -60.9066,
   "matched": "Roldán, Municipio de Roldán, Gran Rosario, Departamento San Lorenzo, Santa Fe, S2134, Argentina"
+ },
+ "Washington, United States": {
+  "lat": 38.8951,
+  "lon": -77.0364,
+  "matched": "Washington, District of Columbia, United States"
+ },
+ "Kayseri, Turkey": {
+  "lat": 38.7219,
+  "lon": 35.4873,
+  "matched": "Kayseri, Melikgazi, Kayseri, İç Anadolu Bölgesi, 38010, Türkiye"
+ },
+ "Česká Lípa, Czech Republic": {
+  "lat": 50.6865,
+  "lon": 14.5373,
+  "matched": "Česká Lípa, okres Česká Lípa, Liberecký kraj, Česko"
+ },
+ "Agadir, Morocco": {
+  "lat": 30.4205,
+  "lon": -9.5839,
+  "matched": "Agadir ⴰⴳⴰⴷⵉⵔ أكادير, Pachalik d'Agadir ⵍⴱⴰⵛⴰⵡⵉⵢⴰ ⵏ ⴰⴳⴰⴷⵉⵔ باشوية أكادير, Préfecture d'Agadir Ida-Ou"
+ },
+ "Bagnoles de l'Orne, France": {
+  "lat": 48.5539,
+  "lon": -0.4229,
+  "matched": "Bagnoles-de-l'Orne, Bagnoles-de-l'Orne-Normandie, Alençon, Orne, Normandie, France métropolitaine, 6"
+ },
+ "Blumenau, Brazil": {
+  "lat": -26.9196,
+  "lon": -49.0658,
+  "matched": "Blumenau, Santa Catarina, Região Sul, Brasil"
+ },
+ "Cincinnati, United States": {
+  "lat": 39.1013,
+  "lon": -84.5127,
+  "matched": "Cincinnati, Hamilton County, Ohio, United States"
+ },
+ "Creteil, France": {
+  "lat": 48.7771,
+  "lon": 2.4531,
+  "matched": "Créteil, Val-de-Marne, Île-de-France, France métropolitaine, 94000, France"
+ },
+ "Esch sur Alzette, Luxembourg": {
+  "lat": 49.496,
+  "lon": 5.985,
+  "matched": "Esch-sur-Alzette, Canton Esch-sur-Alzette, Lëtzebuerg"
+ },
+ "Guanzate, Italy": {
+  "lat": 45.7239,
+  "lon": 9.0108,
+  "matched": "Guanzate, Como, Lombardia, 22070, Italia"
+ },
+ "Itajai, Brazil": {
+  "lat": -26.9047,
+  "lon": -48.6553,
+  "matched": "Itajaí, Santa Catarina, Região Sul, Brasil"
+ },
+ "Kofu, Japan": {
+  "lat": 35.6652,
+  "lon": 138.571,
+  "matched": "甲府市, 山梨県, 日本"
+ },
+ "Linz, Austria": {
+  "lat": 48.3059,
+  "lon": 14.2862,
+  "matched": "Linz, Oberösterreich, Österreich"
+ },
+ "Liuzhou, China": {
+  "lat": 25.001,
+  "lon": 109.3414,
+  "matched": "柳州市, 广西壮族自治区, 中国"
+ },
+ "Los Ángeles, Chile": {
+  "lat": -37.4707,
+  "lon": -72.3517,
+  "matched": "Los Ángeles, Provincia de Bío-Bío, Región del Biobío, Chile"
+ },
+ "Lubin, Poland": {
+  "lat": 51.3974,
+  "lon": 16.2051,
+  "matched": "Lubin, powiat lubiński, województwo dolnośląskie, Polska"
+ },
+ "Macon, France": {
+  "lat": 46.3037,
+  "lon": 4.8322,
+  "matched": "Mâcon, Saône-et-Loire, Bourgogne-Franche-Comté, France métropolitaine, 71000, France"
+ },
+ "Maringa, Brazil": {
+  "lat": -23.4253,
+  "lon": -51.9382,
+  "matched": "Maringá, Paraná, Região Sul, Brasil"
+ },
+ "Newport, United Kingdom": {
+  "lat": 51.5719,
+  "lon": -2.9752,
+  "matched": "Newport, Cymru / Wales, United Kingdom"
+ },
+ "Nova Lima, Brazil": {
+  "lat": -19.9854,
+  "lon": -43.8471,
+  "matched": "Nova Lima, Minas Gerais, Região Sudeste, Brasil"
+ },
+ "Nussloch, Germany": {
+  "lat": 49.3229,
+  "lon": 8.6959,
+  "matched": "Nußloch, Rhein-Neckar-Kreis, Baden-Württemberg, 69226, Deutschland"
+ },
+ "Perth / Sydney, Australia": {
+  "lat": -31.9559,
+  "lon": 115.8606,
+  "matched": "Perth, Western Australia, 6000, Australia"
+ },
+ "Perth, Australia": {
+  "lat": -31.9559,
+  "lon": 115.8606,
+  "matched": "Perth, Western Australia, 6000, Australia"
+ },
+ "Porec, Croatia": {
+  "lat": 45.2272,
+  "lon": 13.5957,
+  "matched": "Grad Poreč, Istarska županija, Hrvatska"
+ },
+ "Reggio Calabria, Italy": {
+  "lat": 38.1035,
+  "lon": 15.6398,
+  "matched": "Reggio di Calabria, Reggio Calabria, Calabria, Italia"
+ },
+ "Ricany, Czech Republic": {
+  "lat": 49.9919,
+  "lon": 14.6542,
+  "matched": "Říčany, okres Praha-východ, Středočeský kraj, 251 01, Česko"
+ },
+ "San Jose, Costa Rica": {
+  "lat": 9.9327,
+  "lon": -84.0797,
+  "matched": "Área Metropolitana de San José, San José, Costa Rica"
+ },
+ "Torrevieja, Spain": {
+  "lat": 37.9775,
+  "lon": -0.6828,
+  "matched": "Torrevieja, el Baix Segura / La Vega Baja, Alacant / Alicante, Comunitat Valenciana, España"
+ },
+ "Toulouse-Balma, France": {
+  "lat": 43.6085,
+  "lon": 1.4923,
+  "matched": "Place de France, La Rivière, Balma, Toulouse, Haute-Garonne, Occitanie, France métropolitaine, 31130"
+ },
+ "Trois-Rivieres, Canada": {
+  "lat": 46.3432,
+  "lon": -72.5428,
+  "matched": "Trois-Rivières, Mauricie, Québec, Canada"
+ },
+ "Tubarão, Brazil": {
+  "lat": -28.4715,
+  "lon": -49.0141,
+  "matched": "Tubarão, Santa Catarina, Região Sul, Brasil"
+ },
+ "Vila Real de Santo Antonio, Portugal": {
+  "lat": 37.1946,
+  "lon": -7.4156,
+  "matched": "Vila Real de Santo António, Faro, Portugal"
+ },
+ "Villers-les-Nancy, France": {
+  "lat": 48.6731,
+  "lon": 6.1536,
+  "matched": "Villers-lès-Nancy, Nancy, Meurthe-et-Moselle, Grand Est, France métropolitaine, 54600, France"
+ },
+ "Viterbo, Italy": {
+  "lat": 42.493,
+  "lon": 11.9488,
+  "matched": "Viterbo, Lazio, Italia"
+ },
+ "Wimbledon, United Kingdom": {
+  "lat": 51.4215,
+  "lon": -0.2064,
+  "matched": "Wimbledon, Greater London, England, SW19 7NL, United Kingdom"
+ },
+ "Cayenne (Guyane), France": {
+  "lat": 4.9372,
+  "lon": -52.3259,
+  "matched": "Cayenne, Guyane, Guyane française, 97300, France"
+ },
+ "Henderson, United States": {
+  "lat": 36.0301,
+  "lon": -114.9815,
+  "matched": "Henderson, Clark County, Nevada, United States"
+ },
+ "Le Lamentin (Martinique - Carribean Islands), France": {
+  "lat": 14.6146,
+  "lon": -61.0018,
+  "matched": "Le Lamentin, Fort-de-France, Martinique, 97232, France"
+ },
+ "Petit-Bourg (Guadeloupe - Carribean Islands), France": {
+  "lat": 16.1914,
+  "lon": -61.5903,
+  "matched": "Petit-Bourg, Basse-Terre, Guadeloupe, 97170, France"
  }
 }

@@ -39,6 +39,7 @@ PAGE = "https://www.itftennis.com/en/tournament-calendar/mens-world-tennis-tour-
 API = "/tennis/api/TournamentApi/GetCalendar"
 UA = "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"
 CIRCUITS = [("ATP", "MT"), ("WTA", "WT")]
+TAKE = 250
 # itftennis.com host nations to the names Wikipedia (and so cities.json) uses.
 COUNTRY = {
     "USA": "United States", "Great Britain": "United Kingdom", "China, P.R.": "China", "China P.R.": "China", "Korea, Rep.": "South Korea", "Korea": "South Korea",
@@ -187,14 +188,21 @@ def fetch_calendar(port, date_from, date_to):
     else:
         raise RuntimeError("calendar page never rendered (challenge not passed?)")
     out = {}
-    for tour, code in CIRCUITS:
-        q = urllib.parse.urlencode({"circuitCode": code, "searchString": "", "skip": 0, "take": 1000, "nationCodes": "", "zoneCodes": "",
+    # The API gives 250 events at most, whatever is asked for, so it is asked in pages.
+    for tour, code, skip in [(t, c, n * TAKE) for t, c in CIRCUITS for n in range(8)]:
+        if skip and len(out[tour]) < skip:
+            continue
+        q = urllib.parse.urlencode({"circuitCode": code, "searchString": "", "skip": skip, "take": TAKE, "nationCodes": "", "zoneCodes": "",
                                     "dateFrom": date_from, "dateTo": date_to, "indoorOutdoor": "", "categories": "", "isOrderAscending": "true",
                                     "orderField": "startDate", "surfaceCodes": ""})
         js = f"fetch({json.dumps(API + '?' + q)}, {{credentials: 'same-origin', headers: {{Accept: 'application/json'}}}}).then(r => r.text())"
         text = dev.evaluate(js)
         try:
-            out[tour] = json.loads(text)
+            page = json.loads(text)
+            items = page.get("items") if isinstance(page, dict) else page
+            if not isinstance(items, list):
+                raise RuntimeError(f"{tour}: unexpected calendar payload: {text[:300]}")
+            out.setdefault(tour, []).extend(items)
         except ValueError:
             raise RuntimeError(f"{tour}: the calendar API did not answer JSON: {text[:200]!r}")
         time.sleep(1)
@@ -219,6 +227,12 @@ def rows(tour, payload):
             continue
         city = (it.get("location") or "").strip() or grade and name.split(" ", 1)[-1].title()
         city = re.sub(r"\s*\((cancelled|postponed|new)\)\s*$", "", city, flags=re.I)  # "Berlin (Cancelled)"
+        # The state, for the geocoder (there is more than one Henderson): on the city, or on the
+        # name, which the link repeats: "w35-las-vegas-nv/usa/".
+        region = (re.search(r",\s*([A-Z]{2})$", city) or re.search(r",\s*([A-Z]{2})$", name) or [None, None])[1]
+        if not region:
+            slug = re.search(r"-([a-z]{2})/usa/", it.get("tournamentLink") or "")
+            region = slug.group(1).upper() if slug else None
         city = re.sub(r",\s*[A-Z]{2}$", "", city).strip().rstrip(",").strip()  # "Fayetteville, AR", "Columbus,"
         city = CITY.get(city, city)
         if city.isupper() or city.islower():  # "VISERBA DI RIMINI", "villena"
@@ -231,6 +245,7 @@ def rows(tour, payload):
         prize = prize.strip() if isinstance(prize, str) and prize.strip() else None
         title = f"{grade.group(1)} {city}"
         out.append({
+            **({"region": region} if region else {}),
             "tour": tour, "name": title, "city": city, "country": country, "category": "ITF", "surface": surface,
             "start": start, "end": end, "prize": prize, "grade": grade.group(1), "draw": None,
             "cancelled": str(it.get("tourStatusCode") or "") in ("CN", "PP") or bool(re.search(r"\((cancelled|postponed)\)", name, re.I)),
@@ -244,7 +259,8 @@ def main():
     ap = argparse.ArgumentParser()
     today = dt.date.today()
     ap.add_argument("--from", dest="date_from", default=today.isoformat())
-    ap.add_argument("--to", dest="date_to", default=dt.date(today.year, 12, 31).isoformat())
+    # As far as the ITF has published, about five months ahead; the turn of the year is no limit.
+    ap.add_argument("--to", dest="date_to", default=(today + dt.timedelta(days=300)).isoformat())
     a = ap.parse_args()
     chrome = find_chrome()
     if not chrome:

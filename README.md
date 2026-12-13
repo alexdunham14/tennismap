@@ -14,13 +14,19 @@ that is how you plan a trip, and exact venues are often not even known.
   Filters for date range, men's/women's, level (Grand Slam, 1000, 500, 250,
   Challenger and WTA 125, ITF, team events), and surface.
 - Three tiers of data, each with its own seed script:
-  1. ATP, WTA, ATP Challenger, WTA 125: Wikipedia's yearly tour pages, once a season.
+  1. ATP, WTA, ATP Challenger, WTA 125: Wikipedia's yearly tour pages, refreshed monthly
+     (the Challenger and 125 ones are filled in a few weeks ahead as the year goes).
   2. ITF World Tennis Tour, men's and women's: about 1,200 events a year,
      published a few months ahead and changed weekly, so refreshed monthly.
   3. Davis Cup and Billie Jean King Cup ties: dated, with host city, refreshed monthly.
 - A monthly workflow that reruns the ITF and cup seeds, geocodes new cities,
-  commits, and deploys. If a source's format changes, that seed fails loudly and
+  and commits. If a source's format changes, that seed fails loudly and
   the site keeps the last good data.
+- **The turn of the year is not an edge.** The file holds last season, this one, and
+  next once its calendars are out, so that in December the weeks ahead run on into
+  January and on 1 January the year just played is still there. Each event carries its
+  season; the date pickers run over all of them, each season is a preset, and the tier
+  counts are those of the season the range starts in.
 - Cities geocoded once into `cities.json`, hand-corrected where needed.
 
 Out of scope: draws, results, players, junior and wheelchair circuits.
@@ -29,7 +35,8 @@ Out of scope: draws, results, players, junior and wheelchair circuits.
 
 Combined men's and women's events (the Slams, Indian Wells, Adelaide's 250
 and 500) come once from each tour's Wikipedia page and are shown once, tagged
-"men & women", merged at display time by name, country, city, and overlapping
+"men & women", merged at display time by name, country, city (or two cities within
+60 km: one page says Mason, the other Cincinnati), and overlapping
 or back-to-back dates. The "How the levels fit together" block is generated
 from the data with a count per level and per ITF grade; clicking a level sets
 the filter. Only the seven rungs of the ranking ladder are numbered there. Team
@@ -43,20 +50,24 @@ tournament, city, or country; the URL carries every filter (`from`, `to`,
 ## Refresh
 
 ```
-./refresh          # this season
-./refresh 2027     # a new season, once its Wikipedia pages exist
+./refresh          # this season, and next once its pages exist; in January last season too
+./refresh 2026     # one season, the others kept as they are on file
 ```
 
-`refresh` runs all three seeds, merges them into `tournaments.json`, and
-geocodes any city not yet in `cities.json`. A GitHub Actions workflow runs it
+`refresh` runs all three seeds, merges them into `tournaments.json`
+(`scripts/merge.py`), and geocodes any city not yet in `cities.json`. A GitHub Actions workflow runs it
 on the first of every month and commits the result; deploying is a `wrangler
 deploy` by hand afterwards. The runner needs a Chrome for the ITF lookahead
 below; `ubuntu-latest` ships `google-chrome`, which `seed/itf.py` finds. `seed/wikipedia.py` parses the schedule
 tables of the `<year> ATP Tour`, `WTA Tour`, `ATP Challenger Tour`, `WTA 125
 tournaments`, and the quarterly `ITF Men's/Women's World Tennis Tour` pages;
 `seed/cups.py` parses the tie tables of the `<year> Davis Cup` and `Billie
-Jean King Cup` pages. Wikipedia reorganises tables occasionally; if a parse
-finds fewer events than expected it says so and exits without writing.
+Jean King Cup` pages. Wikipedia reorganises tables occasionally; if a page
+comes back with under four fifths of the events it had on file, `scripts/merge.py` says so
+and exits without writing. (Until December 2026 each page had a fixed minimum instead, 120
+for the Challengers, which a new season's page does not meet until spring.) A December
+week on a page belongs to the year before only if the page has not got past January: read
+as always the year before, the Challengers of December 2026 were dropped from the site.
 
 The official ITF, Davis Cup, and Billie Jean King Cup sites were checked and
 rejected as the primary source: itftennis.com sits behind bot protection that
@@ -74,8 +85,10 @@ calendar API. The site sits behind an Incapsula JavaScript challenge, so the
 script starts a headless Chrome, opens the calendar page (which passes the
 challenge), and asks the page to call the API over the DevTools protocol; the
 Python side is standard library, Chrome is the one outside dependency (set
-`ITF_CHROME`, or it finds a Playwright chromium or google-chrome). Without a
-Chrome it exits 3 and `refresh` carries on without the lookahead. `refresh`
+`ITF_CHROME`, or it finds a Playwright chromium or google-chrome). The calendar is
+out about five months ahead, and the API gives at most 250 events an answer, so it is read
+in pages. If it cannot be read, `refresh` keeps the events it listed last time, writes the
+rest, and exits 1, which fails the workflow's run after the commit. `refresh`
 adds the itftennis.com rows that Wikipedia does not already have (same tour,
 week, grade, and start of the city name), so played weeks keep Wikipedia's
 row and results. Each row from itftennis.com carries a `link` to its page.
@@ -120,10 +133,13 @@ Run the sweep after each monthly refresh:
 ## Layout
 
 - `tournaments.json`: the data, one object per event.
-- `cities.json`: coordinates per "City, Country" key. Hand fixes stick.
+- `cities.json`: coordinates per "City, Country" key. Hand fixes stick. American names are
+  the ones to check after a refresh: the sources mostly leave the state out, and until
+  December 2026 the Cincinnati Open was in Mason County, Texas. itftennis.com names the
+  state, which `seed/itf.py` passes on as `region` for the geocoder.
 - `index.html`, `styles.css`, `app.js`: the site. Leaflet from cdnjs, tiles
   from OpenStreetMap. No build step.
-- `seed/wikipedia.py`, `seed/cups.py`, `scripts/geocode.py`, `refresh`: the scripts. Standard library.
+- `seed/wikipedia.py`, `seed/cups.py`, `seed/itf.py`, `scripts/merge.py`, `scripts/geocode.py`, `refresh`: the scripts. Standard library.
 
 ## Hosting
 

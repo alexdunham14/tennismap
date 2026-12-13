@@ -13,6 +13,7 @@ import json
 import re
 import sys
 import os
+import urllib.error
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from wikipedia import fetch, Tables, MONTHS  # noqa: E402
 
@@ -31,7 +32,15 @@ def main():
     year = int(sys.argv[1]) if len(sys.argv) > 1 else dt.date.today().year
     out = []
     for tour, cup, title in PAGES:
-        page = fetch(f"https://en.wikipedia.org/wiki/{title.format(y=year)}")
+        try:
+            page = fetch(f"https://en.wikipedia.org/wiki/{title.format(y=year)}")
+        except urllib.error.HTTPError as ex:
+            # Next season's page may not exist yet. One that did and has gone is caught by
+            # scripts/merge.py, which compares with what is on file.
+            if ex.code != 404:
+                raise
+            print(f"{cup}: no {year} page yet", file=sys.stderr)
+            continue
         # Walk the page in order, accumulating each section's prose. The section says
         # "Date: 5–8 February 2026"; fall back to the first date in the season year.
         pos, section, prose, last_date = 0, cup, "", None
